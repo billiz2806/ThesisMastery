@@ -1,0 +1,846 @@
+{
+  "exams": [
+    {
+      "id": "EX01",
+      "ref": "F01",
+      "type": "opción",
+      "level": "Básica",
+      "question": "¿Qué resultado midió directamente el estudio?",
+      "choices": [
+        "Usabilidad percibida",
+        "Reducción de la deserción",
+        "Exactitud predictiva"
+      ],
+      "key": 0,
+      "why": "El SUS recoge la valoración de la experiencia con el prototipo."
+    },
+    {
+      "id": "EX02",
+      "ref": "F02",
+      "type": "cálculo",
+      "level": "Intermedia",
+      "question": "Calcula la tasa interanual de secundaria de Celendín como porcentaje con dos decimales (351 de 8 319).",
+      "choices": [],
+      "key": 4.22,
+      "why": "351 ÷ 8 319 × 100 ≈ 4,22 %."
+    },
+    {
+      "id": "EX03",
+      "ref": "F02",
+      "type": "cálculo",
+      "level": "Intermedia",
+      "question": "Calcula la tasa de primaria de Celendín con dos decimales (98 de 10 322).",
+      "choices": [],
+      "key": 0.95,
+      "why": "98 ÷ 10 322 × 100 ≈ 0,95 %."
+    },
+    {
+      "id": "EX04",
+      "ref": "F03",
+      "type": "error",
+      "level": "Experta",
+      "question": "Identifica el error al explicar el rango histórico de 25–35 %.",
+      "choices": [
+        "Presentarlo como tasa de toda la región en 2020",
+        "Mencionar que la fuente original distingue un grupo de países",
+        "Reconocer que los materiales discrepan en el año"
+      ],
+      "key": 0,
+      "why": "El antecedente original sitúa el rango alrededor de 2000 en un conjunto de países."
+    },
+    {
+      "id": "EX05",
+      "ref": "F04",
+      "type": "verdadero/falso",
+      "level": "Básica",
+      "question": "La relación del estudio con la meta 9.5 del ODS 9 es indirecta.",
+      "choices": [
+        "Verdadero",
+        "Falso"
+      ],
+      "key": 0,
+      "why": "La vinculación es temática y no una medición del indicador del ODS."
+    },
+    {
+      "id": "EX06",
+      "ref": "C01",
+      "type": "relación",
+      "level": "Intermedia",
+      "question": "¿Qué relación conecta correctamente un objetivo con su evidencia?",
+      "choices": [
+        "OE4 y la prueba t bilateral",
+        "OE1 y el contraste del modelo predictivo",
+        "OE3 y la autorización institucional"
+      ],
+      "key": 0,
+      "why": "OE4 examina la significación de la diferencia entre medias."
+    },
+    {
+      "id": "EX07",
+      "ref": "C01",
+      "type": "asociación",
+      "level": "Avanzada",
+      "question": "Relaciona cada objetivo con su procedimiento.",
+      "choices": [
+        "Describir SUS de docentes",
+        "Describir SUS de directores",
+        "Comparación descriptiva",
+        "Contraste inferencial"
+      ],
+      "key": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "why": "Cada objetivo tiene un procedimiento distinto.",
+      "labels": [
+        "OE1",
+        "OE2",
+        "OE3",
+        "OE4"
+      ]
+    },
+    {
+      "id": "EX08",
+      "ref": "C02",
+      "type": "opción",
+      "level": "Básica",
+      "question": "¿Qué plantea H₀?",
+      "choices": [
+        "Igualdad de medias poblacionales SUS",
+        "Una diferencia favorable a directores",
+        "Que el prototipo previene deserción"
+      ],
+      "key": 0,
+      "why": "La hipótesis nula establece igualdad de medias."
+    },
+    {
+      "id": "EX09",
+      "ref": "C03",
+      "type": "asociación",
+      "level": "Intermedia",
+      "question": "Relaciona cada componente con su función.",
+      "choices": [
+        "Variable de estudio",
+        "Variable de agrupación",
+        "Indicador"
+      ],
+      "key": [
+        0,
+        1,
+        2
+      ],
+      "why": "Usabilidad percibida, perfil y SUS global cumplen funciones distintas.",
+      "labels": [
+        "Usabilidad percibida",
+        "Perfil",
+        "Puntaje SUS global"
+      ]
+    },
+    {
+      "id": "EX10",
+      "ref": "T01",
+      "type": "verdadero/falso",
+      "level": "Básica",
+      "question": "Un SUS alto prueba que los usuarios ejecutaron las tareas en menos tiempo.",
+      "choices": [
+        "Verdadero",
+        "Falso"
+      ],
+      "key": 1,
+      "why": "El SUS mide una percepción global; el tiempo exige observación."
+    },
+    {
+      "id": "EX11",
+      "ref": "T02",
+      "type": "error",
+      "level": "Intermedia",
+      "question": "¿Cuál afirmación excede lo medido?",
+      "choices": [
+        "El TAM se discutió como fundamento",
+        "El estudio estimó intención de uso mediante indicadores TAM",
+        "Las alertas del prototipo eran simuladas"
+      ],
+      "key": 1,
+      "why": "El estudio no midió constructos TAM como variables."
+    },
+    {
+      "id": "EX12",
+      "ref": "T03",
+      "type": "opción",
+      "level": "Avanzada",
+      "question": "¿Qué cautela aplica al citar los 76,86 puntos de Bhattacharya y colaboradores?",
+      "choices": [
+        "Las tareas y el contexto de uso difieren",
+        "Eran resultados predictivos de PREVI-EDU",
+        "Se midió el mismo grupo de Celendín"
+      ],
+      "key": 0,
+      "why": "El antecedente comparte el SUS y el perfil docente, no las tareas."
+    },
+    {
+      "id": "EX13",
+      "ref": "M01",
+      "type": "opción",
+      "level": "Básica",
+      "question": "¿Qué describe el diseño?",
+      "choices": [
+        "No experimental, transversal y descriptivo-comparativo",
+        "Experimental y longitudinal",
+        "Ensayo aleatorizado antes y después"
+      ],
+      "key": 0,
+      "why": "Se registró una medición por persona y se compararon perfiles existentes."
+    },
+    {
+      "id": "EX14",
+      "ref": "M02",
+      "type": "error",
+      "level": "Avanzada",
+      "question": "¿Qué inferencia sobre los 60 participantes es incorrecta?",
+      "choices": [
+        "El muestreo fue por conveniencia",
+        "Hubo 30 por perfil",
+        "El equilibrio entre grupos garantiza representatividad"
+      ],
+      "key": 2,
+      "why": "Un tamaño equilibrado ayuda a comparar, pero no cambia la selección."
+    },
+    {
+      "id": "EX15",
+      "ref": "M03",
+      "type": "orden",
+      "level": "Intermedia",
+      "question": "Ordena el procedimiento desde la convocatoria.",
+      "choices": [
+        "Invitar y obtener consentimiento",
+        "Interactuar con el prototipo",
+        "Responder el SUS",
+        "Procesar los puntajes"
+      ],
+      "key": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "why": "El SUS se aplicó tras la interacción; en remoto se entregó después."
+    },
+    {
+      "id": "EX16",
+      "ref": "M04",
+      "type": "interpretación",
+      "level": "Avanzada",
+      "question": "¿Qué respalda el alfa global de 0,838?",
+      "choices": [
+        "Consistencia interna del conjunto de respuestas",
+        "Equivalencia entre perfiles",
+        "Validez predictiva"
+      ],
+      "key": 0,
+      "why": "El coeficiente no acredita equivalencia ni validez predictiva."
+    },
+    {
+      "id": "EX17",
+      "ref": "D01",
+      "type": "orden",
+      "level": "Intermedia",
+      "question": "Ordena las etapas documentadas de Design Thinking.",
+      "choices": [
+        "Empatizar",
+        "Definir",
+        "Idear",
+        "Prototipar",
+        "Evaluar"
+      ],
+      "key": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "why": "El trabajo parte de necesidades y termina en la evaluación del prototipo."
+    },
+    {
+      "id": "EX18",
+      "ref": "D01",
+      "type": "verdadero/falso",
+      "level": "Avanzada",
+      "question": "El informe permite sumar seis entrevistas y 60 cuestionarios como 66 personas únicas.",
+      "choices": [
+        "Verdadero",
+        "Falso"
+      ],
+      "key": 1,
+      "why": "No se conoce si hubo participantes en común."
+    },
+    {
+      "id": "EX19",
+      "ref": "D02",
+      "type": "relación",
+      "level": "Intermedia",
+      "question": "¿Qué actividad corresponde a continuidad del seguimiento, N04?",
+      "choices": [
+        "Registrar acciones, responsables y acuerdos",
+        "Predecir con un modelo validado",
+        "Medir intención de uso TAM"
+      ],
+      "key": 0,
+      "why": "N04 se relaciona con RF10 y RF11."
+    },
+    {
+      "id": "EX20",
+      "ref": "D03",
+      "type": "error",
+      "level": "Avanzada",
+      "question": "¿Cuál afirmación confunde propuesta e implementación?",
+      "choices": [
+        "Participaron usuarios con un prototipo interactivo",
+        "La arquitectura futura quedó documentada",
+        "El piloto acreditó integración operativa con SIAGIE"
+      ],
+      "key": 2,
+      "why": "La interoperabilidad quedó como escenario futuro."
+    },
+    {
+      "id": "EX21",
+      "ref": "R01",
+      "type": "cálculo",
+      "level": "Básica",
+      "question": "¿Qué porcentaje de docentes estuvo en bueno o excelente? Usa 27 de 30.",
+      "choices": [],
+      "key": 90,
+      "why": "27 ÷ 30 × 100 = 90 %."
+    },
+    {
+      "id": "EX22",
+      "ref": "R02",
+      "type": "gráfico",
+      "level": "Intermedia",
+      "question": "Al comparar las barras de medias SUS, ¿qué indica su altura?",
+      "choices": [
+        "Los directores tuvieron una media observada mayor",
+        "Los directores fueron significativamente superiores",
+        "Los perfiles fueron equivalentes"
+      ],
+      "key": 0,
+      "why": "Las barras muestran 82,6 frente a 78,7 puntos como media descriptiva."
+    },
+    {
+      "id": "EX23",
+      "ref": "R03",
+      "type": "cálculo",
+      "level": "Intermedia",
+      "question": "Si un ítem par tiene respuesta 2, ¿qué aporte genera antes de multiplicar por 2,5?",
+      "choices": [],
+      "key": 3,
+      "why": "En los pares se aplica 5 − respuesta."
+    },
+    {
+      "id": "EX24",
+      "ref": "R03",
+      "type": "cálculo",
+      "level": "Avanzada",
+      "question": "Ejercicio hipotético. Si las diez contribuciones recodificadas suman 30, ¿qué puntaje SUS resulta?",
+      "choices": [],
+      "key": 75,
+      "why": "30 × 2,5 = 75 puntos. Es un ejercicio, no un resultado individual observado."
+    },
+    {
+      "id": "EX25",
+      "ref": "R04",
+      "type": "interpretación",
+      "level": "Avanzada",
+      "question": "¿Qué decisión corresponde a p = 0,063 y α = 0,05?",
+      "choices": [
+        "No rechazar H₀",
+        "Aceptar equivalencia",
+        "Rechazar H₀"
+      ],
+      "key": 0,
+      "why": "El valor p supera el nivel de significación."
+    },
+    {
+      "id": "EX26",
+      "ref": "R04",
+      "type": "interpretación",
+      "level": "Experta",
+      "question": "¿Qué implica que el IC de −0,22 a 8,05 cruce cero?",
+      "choices": [
+        "El contraste no descarta cero y admite diferencias positivas de varios puntos",
+        "Prueba que ambas medias son iguales",
+        "El efecto de Cohen es necesariamente cero"
+      ],
+      "key": 0,
+      "why": "El intervalo expresa incertidumbre de la diferencia estimada."
+    },
+    {
+      "id": "EX27",
+      "ref": "R05",
+      "type": "error",
+      "level": "Experta",
+      "question": "¿Cuál procedimiento no puede reproducirse solo con tamaños, medias y desviaciones estándar por perfil?",
+      "choices": [
+        "Aproximar la t agrupada",
+        "Aproximar d de Cohen",
+        "Calcular el alfa ítem por ítem de la muestra"
+      ],
+      "key": 2,
+      "why": "El alfa exige las respuestas recodificadas o su matriz de covarianzas."
+    },
+    {
+      "id": "EX28",
+      "ref": "Q01",
+      "type": "relación",
+      "level": "Intermedia",
+      "question": "¿Qué aporte está respaldado?",
+      "choices": [
+        "Línea base de usabilidad percibida",
+        "Disminución demostrada de la deserción",
+        "Validación operativa del modelo predictivo"
+      ],
+      "key": 0,
+      "why": "El aporte se delimita a percepción de uso bajo las condiciones evaluadas."
+    },
+    {
+      "id": "EX29",
+      "ref": "Q02",
+      "type": "opción",
+      "level": "Avanzada",
+      "question": "¿Qué medición ayuda a localizar dificultades concretas?",
+      "choices": [
+        "Observar tiempos, errores y finalización por tarea",
+        "Convertir puntos SUS en porcentajes",
+        "Eliminar los casos marginales"
+      ],
+      "key": 0,
+      "why": "Observar tareas aporta desempeño objetivo y contexto."
+    },
+    {
+      "id": "EX30",
+      "ref": "J02",
+      "type": "interpretación",
+      "level": "Experta",
+      "question": "¿Qué supuesto no resuelven Shapiro-Wilk y Levene?",
+      "choices": [
+        "Independencia ante posible agrupamiento por institución o sesión",
+        "Homogeneidad de varianzas",
+        "Normalidad dentro de los perfiles"
+      ],
+      "key": 0,
+      "why": "No identifican dependencia entre respuestas de una misma institución o sesión."
+    }
+  ],
+  "bank": [
+    {
+      "id": "DB01",
+      "ref": "F01",
+      "title": "Ámbito y año",
+      "value": "Celendín · 2026",
+      "meaning": "Lugar y año del estudio de usabilidad.",
+      "priority": "Importante"
+    },
+    {
+      "id": "DB02",
+      "ref": "F02",
+      "title": "Mundo · 2024",
+      "value": "273 millones",
+      "meaning": "Niños y jóvenes fuera de la escuela.",
+      "priority": "Importante"
+    },
+    {
+      "id": "DB03",
+      "ref": "F02",
+      "title": "Deserción interanual de primaria",
+      "value": "0,95 % · 98 de 10 322",
+      "meaning": "Celendín, 2023–2024.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB04",
+      "ref": "F02",
+      "title": "Deserción interanual de secundaria",
+      "value": "4,22 % · 351 de 8 319",
+      "meaning": "Celendín, 2023–2024.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB05",
+      "ref": "F03",
+      "title": "Antecedente regional histórico",
+      "value": "25–35 % alrededor de 2000",
+      "meaning": "Grupo de ocho países, con discrepancia en el año consignado.",
+      "priority": "Importante"
+    },
+    {
+      "id": "DB06",
+      "ref": "C01",
+      "title": "Objetivos específicos",
+      "value": "4 objetivos",
+      "meaning": "Medición por perfil, comparación descriptiva y contraste.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB07",
+      "ref": "C02",
+      "title": "Hipótesis bilateral",
+      "value": "H₀: μD = μR · H₁: μD ≠ μR",
+      "meaning": "Medias poblacionales del SUS por perfil.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB08",
+      "ref": "C03",
+      "title": "Indicador de estudio",
+      "value": "Puntaje global SUS de 0 a 100",
+      "meaning": "El perfil cumple una función de agrupación.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB09",
+      "ref": "T01",
+      "title": "Autor de la escala SUS",
+      "value": "John Brooke · 1996",
+      "meaning": "Referencia del instrumento original.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB10",
+      "ref": "T01",
+      "title": "Fundamento de usabilidad",
+      "value": "ISO 9241-11",
+      "meaning": "Efectividad, eficiencia y satisfacción en un contexto.",
+      "priority": "Importante"
+    },
+    {
+      "id": "DB11",
+      "ref": "T03",
+      "title": "Antecedente docente",
+      "value": "Bhattacharya et al. · 76,86 puntos",
+      "meaning": "Usuarios docentes y tareas distintas.",
+      "priority": "Importante"
+    },
+    {
+      "id": "DB12",
+      "ref": "M02",
+      "title": "Población objetivo",
+      "value": "Docentes y directores de IE de Celendín",
+      "meaning": "El informe delimita el ámbito sin asignar un total poblacional.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB13",
+      "ref": "M02",
+      "title": "Muestra",
+      "value": "60 · 30 docentes y 30 directores",
+      "meaning": "Incluye encargados de dirección.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB14",
+      "ref": "M03",
+      "title": "Modalidad presencial",
+      "value": "≈45 min",
+      "meaning": "SUS al terminar.",
+      "priority": "Importante"
+    },
+    {
+      "id": "DB15",
+      "ref": "M03",
+      "title": "Aplicación remota",
+      "value": "3 sesiones de 30–40 min",
+      "meaning": "Zoom y entrega posterior del SUS.",
+      "priority": "Importante"
+    },
+    {
+      "id": "DB16",
+      "ref": "M04",
+      "title": "Estructura del SUS",
+      "value": "10 ítems · 5 opciones",
+      "meaning": "Alternan enunciados positivos y negativos.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB17",
+      "ref": "M04",
+      "title": "Consistencia interna",
+      "value": "α = 0,838",
+      "meaning": "Alfa global sobre la muestra.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB18",
+      "ref": "D01",
+      "title": "Entrevistas de empatía",
+      "value": "6 · 3 por perfil",
+      "meaning": "Informaron el diseño y no deben sumarse como participantes únicos.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB19",
+      "ref": "D02",
+      "title": "Catálogo",
+      "value": "RF01–RF20 y RNF01–RNF07",
+      "meaning": "Trazabilidad con las necesidades N01 a N06.",
+      "priority": "Importante"
+    },
+    {
+      "id": "DB20",
+      "ref": "D03",
+      "title": "Tecnologías del prototipo",
+      "value": "HTML, CSS y JavaScript",
+      "meaning": "Alertas simuladas durante la evaluación.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB21",
+      "ref": "D03",
+      "title": "Arquitectura técnica",
+      "value": "Monolito modular propuesto",
+      "meaning": "Corresponde al escenario futuro.",
+      "priority": "Importante"
+    },
+    {
+      "id": "DB22",
+      "ref": "R01",
+      "title": "Docentes",
+      "value": "78,7 puntos · 90 % favorable",
+      "meaning": "Media y proporción, respectivamente.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB23",
+      "ref": "R02",
+      "title": "Directores",
+      "value": "82,6 puntos · 96,7 % favorable",
+      "meaning": "Media y proporción, respectivamente.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB24",
+      "ref": "R03",
+      "title": "Fórmula SUS",
+      "value": "2,5 × suma de contribuciones",
+      "meaning": "Impares: x − 1. Pares: 5 − x.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB25",
+      "ref": "R04",
+      "title": "Diferencia observada",
+      "value": "+3,92 puntos",
+      "meaning": "Directores menos docentes.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB26",
+      "ref": "R04",
+      "title": "Prueba t",
+      "value": "t(58) = 1,90 · p = 0,063",
+      "meaning": "No se rechazó H₀ con α = 0,05.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB27",
+      "ref": "R04",
+      "title": "Intervalo y tamaño del efecto",
+      "value": "IC 95 % [−0,22; 8,05] · d = 0,489",
+      "meaning": "Incertidumbre de la diferencia y magnitud estandarizada.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB28",
+      "ref": "R04",
+      "title": "Shapiro-Wilk",
+      "value": "W = 0,964 para ambos perfiles",
+      "meaning": "p docentes = 0,384 y p directores = 0,395.",
+      "priority": "Importante"
+    },
+    {
+      "id": "DB29",
+      "ref": "R04",
+      "title": "Levene",
+      "value": "F(1,58) = 0,00559 · p = 0,941",
+      "meaning": "No se encontró evidencia suficiente de varianzas distintas.",
+      "priority": "Importante"
+    },
+    {
+      "id": "DB30",
+      "ref": "Q01",
+      "title": "Aporte",
+      "value": "Línea base de usabilidad percibida",
+      "meaning": "Orientación para futuras pruebas del prototipo.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB31",
+      "ref": "Q02",
+      "title": "Próxima evaluación",
+      "value": "Finalización, tiempo, errores y ayuda",
+      "meaning": "Observar tareas y volver a aplicar SUS.",
+      "priority": "Indispensable"
+    },
+    {
+      "id": "DB32",
+      "ref": "J02",
+      "title": "Datos ausentes",
+      "value": "Institución, sesión y modalidad por persona",
+      "meaning": "Limita la evaluación de dependencia y condiciones.",
+      "priority": "Complementario"
+    }
+  ],
+  "slideLinks": [
+    [
+      "F01"
+    ],
+    [
+      "F02",
+      "F03",
+      "D02"
+    ],
+    [
+      "C01",
+      "C02",
+      "C03"
+    ],
+    [
+      "D03",
+      "D02"
+    ],
+    [
+      "M01",
+      "M02"
+    ],
+    [
+      "M03",
+      "J02"
+    ],
+    [
+      "M04",
+      "R03"
+    ],
+    [
+      "R01",
+      "T03"
+    ],
+    [
+      "R02",
+      "T03"
+    ],
+    [
+      "R04",
+      "R05",
+      "C02"
+    ],
+    [
+      "Q01"
+    ],
+    [
+      "Q02"
+    ],
+    [
+      "J01",
+      "J02"
+    ]
+  ],
+  "juryBasics": [
+    {
+      "id": "B01",
+      "refs": [
+        "F01"
+      ],
+      "question": "¿Dónde y en qué año se evaluó el prototipo?",
+      "answer": "En instituciones educativas de la provincia de Celendín durante 2026.",
+      "followup": "¿Los porcentajes locales son de ese mismo año?",
+      "reply": "No. El contexto de deserción local es el periodo 2023–2024.",
+      "level": "Básica",
+      "category": "Interpretación"
+    },
+    {
+      "id": "B02",
+      "refs": [
+        "C01"
+      ],
+      "question": "¿Cuántos objetivos específicos organizan el análisis?",
+      "answer": "Cuatro. Dos describen los perfiles, uno compara y otro contrasta la diferencia.",
+      "followup": "¿Qué objetivo aborda la significación estadística?",
+      "reply": "El cuarto objetivo específico.",
+      "level": "Básica",
+      "category": "Interpretación"
+    },
+    {
+      "id": "B03",
+      "refs": [
+        "T01"
+      ],
+      "question": "¿Qué diferencia hay entre usabilidad percibida y tiempo por tarea?",
+      "answer": "La primera es una valoración de uso. El tiempo es una medida observada de desempeño.",
+      "followup": "¿Cuál mediste?",
+      "reply": "La usabilidad percibida mediante SUS.",
+      "level": "Básica",
+      "category": "Interpretación"
+    },
+    {
+      "id": "B04",
+      "refs": [
+        "M02"
+      ],
+      "question": "¿Cuántas personas respondieron el SUS?",
+      "answer": "Sesenta: 30 docentes y 30 directores, incluidos encargados de dirección en el segundo grupo.",
+      "followup": "¿Cómo se seleccionaron?",
+      "reply": "Por conveniencia y participación voluntaria.",
+      "level": "Básica",
+      "category": "Interpretación"
+    },
+    {
+      "id": "B05",
+      "refs": [
+        "D01"
+      ],
+      "question": "¿Para qué se realizaron las entrevistas de empatía?",
+      "answer": "Para identificar necesidades y orientar el diseño de los recorridos del prototipo.",
+      "followup": "¿Cuántas se hicieron?",
+      "reply": "Seis, tres por perfil.",
+      "level": "Básica",
+      "category": "Interpretación"
+    },
+    {
+      "id": "B06",
+      "refs": [
+        "R04"
+      ],
+      "question": "¿Cuál fue la diferencia de medias observada?",
+      "answer": "3,92 puntos SUS a favor de los directores en la muestra.",
+      "followup": "¿Significa que la diferencia fue significativa?",
+      "reply": "El resultado bilateral p = 0,063 supera α = 0,05.",
+      "level": "Básica",
+      "category": "Interpretación"
+    },
+    {
+      "id": "B07",
+      "refs": [
+        "Q02"
+      ],
+      "question": "¿Qué sigue después de una valoración SUS favorable?",
+      "answer": "Observar tareas para identificar obstáculos y medir finalización, tiempos, errores y ayuda.",
+      "followup": "¿Por qué medir de nuevo el SUS?",
+      "reply": "Para comparar la percepción tras realizar ajustes, en condiciones bien documentadas.",
+      "level": "Básica",
+      "category": "Interpretación"
+    },
+    {
+      "id": "B08",
+      "refs": [
+        "J01"
+      ],
+      "question": "¿Qué tres elementos debe tener una respuesta breve al jurado?",
+      "answer": "Una afirmación directa, la evidencia concreta y el límite de la inferencia.",
+      "followup": "¿Qué evidencia citarías para el contraste?",
+      "reply": "Tabla XI para t, p, intervalo y tamaño del efecto.",
+      "level": "Básica",
+      "category": "Interpretación"
+    }
+  ]
+}

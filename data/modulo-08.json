@@ -1,0 +1,119 @@
+{
+  "id": 8,
+  "name": "Defensa ante el jurado",
+  "concepts": [
+    "Afirmación y evidencia",
+    "Repregunta",
+    "Alcance de resultados",
+    "Coherencia científica",
+    "Defensa estadística",
+    "Riesgo de interpretación"
+  ],
+  "essentials": [
+    [
+      "Ruta de respuesta",
+      "Afirmación, evidencia y límite",
+      "Guion, respuestas del jurado"
+    ],
+    [
+      "Pregunta sensible",
+      "El modelo predictivo se simuló",
+      "Anexo 7 y lámina 4"
+    ]
+  ],
+  "panels": [
+    {
+      "kind": "matrix",
+      "title": "Puntos vulnerables y respuestas defendibles",
+      "source": "Informe, Metodología, Discusión, anexos 2, 7 y 8; guion",
+      "columns": [
+        "Pregunta",
+        "Respuesta breve defendible",
+        "Evitar"
+      ],
+      "rows": [
+        [
+          "¿Predijeron deserción?",
+          "Se evaluó la interacción con alertas simuladas",
+          "Atribuir exactitud de un modelo externo al prototipo"
+        ],
+        [
+          "¿La muestra representa a toda Celendín?",
+          "Fue por conveniencia y explica las valoraciones de las personas evaluadas",
+          "Presentar n = 60 como garantía de representatividad"
+        ],
+        [
+          "¿p > 0,05 demuestra igualdad?",
+          "La evidencia fue insuficiente para rechazar la igualdad de medias",
+          "Aceptar H₀ o afirmar equivalencia"
+        ],
+        [
+          "¿El alfa demuestra validez?",
+          "El valor global sustenta consistencia interna de las respuestas de la muestra",
+          "Afirmar equivalencia por perfil o revalidación completa"
+        ],
+        [
+          "¿Controlaron presencial y remoto?",
+          "Se conocen diferencias del procedimiento, pero faltan datos individuales",
+          "Afirmar control estadístico de la modalidad"
+        ],
+        [
+          "¿Hay permiso oficial para integrar SIAGIE?",
+          "El informe mantiene la interoperabilidad como propuesta futura y documenta ausencia de oficio para la convocatoria",
+          "Confundir la conformidad del asesor con una autorización oficial"
+        ]
+      ]
+    },
+    {
+      "kind": "defense",
+      "title": "Banco académico de defensa",
+      "source": "Informe y guion; respuestas entrenables por módulo"
+    }
+  ],
+  "topics": {
+    "J01": {
+      "lesson": {
+        "heading": "Preparar una respuesta en tres pasos",
+        "body": "Empieza contestando de forma directa. Cita un resultado o una decisión documentada. Termina explicando el límite de esa evidencia y, si aporta valor, propone la siguiente medición.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-J01",
+        "question": "¿Usabilidad buena significa que la tecnología funcionó bien?",
+        "answer": "La evaluación respalda una percepción global favorable tras usar el prototipo. Para verificar el funcionamiento operativo, necesitaríamos pruebas de tareas, datos de operación y criterios definidos.",
+        "followup": "¿Dónde está ese límite?",
+        "reply": "En Discusión, Conclusiones y el Anexo 7, alcance de pruebas.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "F01",
+        "D03",
+        "M04",
+        "Q01"
+      ]
+    },
+    "J02": {
+      "lesson": {
+        "heading": "Cómo defender una limitación",
+        "body": "Vincula el registro faltante con la inferencia que afecta. La versión por persona, modalidad, fecha, institución y sesión afectan la comparabilidad e independencia; su ausencia no se remedia reinterpretando los puntajes.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-J02",
+        "question": "¿Cómo sabes que tus observaciones son independientes?",
+        "answer": "El análisis empleó la prueba para muestras independientes por perfil. No se pudo comprobar una posible dependencia por institución o sesión porque la base no registra esas variables.",
+        "followup": "¿Qué harías si hubiera agrupación?",
+        "reply": "Registraría la institución y la sesión y planificaría el análisis en función del diseño y la cantidad de grupos observados.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "M02",
+        "M03",
+        "R04",
+        "Q02"
+      ]
+    }
+  }
+}

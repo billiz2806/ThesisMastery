@@ -1,0 +1,177 @@
+{
+  "id": 2,
+  "name": "Coherencia",
+  "concepts": [
+    "Problema general",
+    "Objetivo general",
+    "Objetivos específicos",
+    "Hipótesis bilateral",
+    "Variable de estudio",
+    "Variable de agrupación",
+    "Operacionalización"
+  ],
+  "essentials": [
+    [
+      "Hipótesis nula",
+      "μ docentes = μ directores",
+      "Introducción y Anexo 5"
+    ],
+    [
+      "Indicador",
+      "Puntaje global SUS de 0 a 100",
+      "Anexos 1, 2 y 5"
+    ]
+  ],
+  "panels": [
+    {
+      "kind": "consistency",
+      "title": "Matriz de consistencia navegable",
+      "source": "Informe, Anexo 5 y Tablas IV–XI",
+      "items": [
+        [
+          "OE1",
+          "Describir la valoración docente",
+          "Tablas IV y V",
+          "R01"
+        ],
+        [
+          "OE2",
+          "Describir la valoración directiva",
+          "Tablas VI y VII",
+          "R02"
+        ],
+        [
+          "OE3",
+          "Comparar medias, medianas y dispersión",
+          "Tabla VIII y Figura I",
+          "R04"
+        ],
+        [
+          "OE4",
+          "Contrastar la diferencia entre medias",
+          "Tablas IX, X y XI",
+          "R04"
+        ]
+      ]
+    },
+    {
+      "kind": "matrix",
+      "title": "Operacionalización",
+      "source": "Informe, metodología y Anexos 1, 2 y 5",
+      "columns": [
+        "Elemento",
+        "Definición operativa",
+        "Medición"
+      ],
+      "rows": [
+        [
+          "Usabilidad percibida",
+          "Percepción de uso tras interactuar con el prototipo",
+          "SUS global de 0–100, calculado con 10 ítems"
+        ],
+        [
+          "Perfil del participante",
+          "Función ejercida en la institución",
+          "Categoría nominal docente o director; incluye encargados"
+        ],
+        [
+          "Efectividad, eficiencia, satisfacción",
+          "Fundamento de la ISO para comprender la usabilidad",
+          "El informe no reporta puntuaciones independientes para estos componentes"
+        ]
+      ]
+    },
+    {
+      "kind": "flow",
+      "title": "Secuencia lógica del contraste",
+      "source": "Informe, introducción, metodología y Tabla XI",
+      "items": [
+        [
+          "Pregunta",
+          "¿Qué diferencias hay en usabilidad percibida?",
+          "C01"
+        ],
+        [
+          "Observación",
+          "Una puntuación SUS por persona y un perfil de agrupación.",
+          "C03"
+        ],
+        [
+          "Hipótesis",
+          "Las medias son iguales frente a una diferencia en cualquier sentido.",
+          "C02"
+        ],
+        [
+          "Decisión",
+          "Comparar p con α e interpretar magnitud e incertidumbre.",
+          "R04"
+        ]
+      ]
+    }
+  ],
+  "topics": {
+    "C01": {
+      "lesson": {
+        "heading": "Pregunta, objetivo general y específicos",
+        "body": "La pregunta general y el objetivo general coinciden en población, ámbito, contexto y variable. Los cuatro objetivos específicos descomponen esa pregunta en dos descripciones, una comparación descriptiva y un contraste. El Anexo 5 formula objetivos específicos; no enumera preguntas específicas independientes.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-C01",
+        "question": "¿Por qué separar comparar y contrastar?",
+        "answer": "Comparar describe lo observado en la muestra. Contrastar evalúa cuán compatible es esa diferencia con la hipótesis nula bajo los supuestos de la prueba.",
+        "followup": "¿Cuáles objetivos son descriptivos?",
+        "reply": "OE1 y OE2 caracterizan cada perfil, y OE3 describe la diferencia observada.",
+        "category": "Interpretación",
+        "level": "Intermedia"
+      },
+      "related": [
+        "C03",
+        "M01",
+        "Q01",
+        "R04"
+      ]
+    },
+    "C02": {
+      "lesson": {
+        "heading": "Qué afirman las hipótesis",
+        "body": "μD y μR representan las medias poblacionales, no las medias observadas. El signo de la resta se fijó como directores menos docentes. H₁ es bilateral, aunque el resultado descriptivo haya sido positivo.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-C02",
+        "question": "¿Aceptaron H₀?",
+        "answer": "No se rechazó H₀ con α = 0,05. La prueba no fue de equivalencia y el intervalo incluye valores mayores que cero.",
+        "followup": "¿Qué distingue una prueba de equivalencia?",
+        "reply": "Exige definir un margen de diferencia aceptable y diseñar un análisis que lo evalúe. En este estudio no se fijó ese margen.",
+        "category": "Interpretación",
+        "level": "Intermedia"
+      },
+      "related": [
+        "R04",
+        "J02"
+      ]
+    },
+    "C03": {
+      "lesson": {
+        "heading": "Qué es concepto y qué es medida",
+        "body": "La definición conceptual se apoya en el marco de usabilidad, mientras la definición operacional indica cómo se obtuvieron los valores: diez respuestas recodificadas y una puntuación SUS global. El perfil solo organiza los grupos.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-C03",
+        "question": "¿Dónde están las dimensiones de tu variable?",
+        "answer": "La matriz del informe usa el puntaje global como indicador. Los componentes de la ISO orientan la teoría, pero nuestro análisis no estima puntuaciones separadas por efectividad, eficiencia y satisfacción.",
+        "followup": "¿El perfil es una variable manipulada?",
+        "reply": "No. Se registró la función existente que ejercía el participante.",
+        "category": "Interpretación",
+        "level": "Intermedia"
+      },
+      "related": [
+        "M04",
+        "R03",
+        "T01"
+      ]
+    }
+  }
+}

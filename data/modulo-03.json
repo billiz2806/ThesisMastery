@@ -1,0 +1,193 @@
+{
+  "id": 3,
+  "name": "Fundamentos teóricos",
+  "concepts": [
+    "Usabilidad",
+    "Contexto de uso",
+    "Experiencia de usuario",
+    "TAM",
+    "SUS",
+    "Aprendizaje automático",
+    "Exactitud",
+    "Precisión",
+    "Aplicación web"
+  ],
+  "essentials": [
+    [
+      "Brooke (1996)",
+      "SUS, 10 ítems",
+      "Referencia [15]"
+    ],
+    [
+      "ISO 9241-11",
+      "Usuarios, objetivos y contexto de uso",
+      "Referencia [14]"
+    ]
+  ],
+  "panels": [
+    {
+      "kind": "matrix",
+      "title": "Antecedentes y qué aportan al estudio",
+      "source": "Informe, introducción [17]–[27] y discusión",
+      "columns": [
+        "Autor o referencia",
+        "Resultado reportado",
+        "Relación y límite"
+      ],
+      "rows": [
+        [
+          "Yanquén y Otálora [17]",
+          "32 participantes; funcionalidad y atributos móviles",
+          "Complementa la idea de evaluar atributos; sus porcentajes no son SUS"
+        ],
+        [
+          "Escobar et al. [18]",
+          "82 puntos SUS y 88 % de eficacia en una aplicación móvil educativa",
+          "Separa desempeño y percepción; participaron estudiantes"
+        ],
+        [
+          "Orfanou et al. [19]",
+          "76,27 de promedio SUS; 11 estudios y 769 estudiantes",
+          "Referencia educativa con población y tareas distintas"
+        ],
+        [
+          "Rodrigues et al. [20]",
+          "87,17 SUS; 15 profesionales de salud; α 0,881",
+          "Mismo instrumento, dominio y muestra diferentes"
+        ],
+        [
+          "Barboza et al. [21]",
+          "Cinco modelos; Gradient Boosting 97,27 % de exactitud y 99,28 % de precisión",
+          "Contraste de validación predictiva; PREVI-EDU simuló alertas"
+        ],
+        [
+          "Bhattacharya et al. [22]",
+          "76,86 SUS con 39 docentes; reducción de tiempo de seguimiento de 27,96 %",
+          "Perfil semejante y tareas distintas; PREVI-EDU no midió tiempo"
+        ],
+        [
+          "Lirola y Pérez [23]",
+          "70,20 SUS con 24 docentes de formación profesional a distancia",
+          "Contexto educativo distinto; selección no probabilística"
+        ],
+        [
+          "Vlachogianni et al. [24]",
+          "66,88 en LMS y 63,81 en sitios universitarios; p = 0,165 entre perfiles en LMS",
+          "Comparación por perfil en sistemas diferentes"
+        ],
+        [
+          "Hyzy et al. [25]",
+          "76,64 en aplicaciones de salud; 68,05 al excluir actividad física",
+          "El referente depende del dominio y de las aplicaciones incluidas"
+        ],
+        [
+          "Lorincz et al. [26]",
+          "Estudio de prototipo web frente a la versión implementada, dos grupos de cinco",
+          "Apoya estudiar prototipos temprano; no identifica problemas concretos de PREVI-EDU"
+        ],
+        [
+          "Vlachogianni y Tselios [27]",
+          "42 estudios con PSSUQ y CSUQ; media general 72,75",
+          "Contexto de usabilidad educativa con cuestionarios distintos del SUS"
+        ]
+      ]
+    },
+    {
+      "kind": "matrix",
+      "title": "Conceptos que suelen confundirse",
+      "source": "Informe, marco teórico y metodología [14], [15], [28]–[33]",
+      "columns": [
+        "Conceptos",
+        "Cómo distinguirlos",
+        "Qué midió el estudio"
+      ],
+      "rows": [
+        [
+          "Usabilidad y UX",
+          "Usabilidad se refiere al uso para fines específicos; UX abarca percepciones y respuestas más amplias",
+          "Usabilidad percibida con SUS"
+        ],
+        [
+          "Usabilidad y aceptación",
+          "TAM aborda utilidad, facilidad percibida e intención de uso",
+          "No se midieron constructos TAM"
+        ],
+        [
+          "Percepción y desempeño",
+          "Cuestionario subjetivo frente a métricas por tarea",
+          "SUS; faltan registros de tiempo, errores y éxito"
+        ],
+        [
+          "Alerta simulada y predicción",
+          "Una presentación hipotética frente a la salida validada de un modelo",
+          "Experiencia de interacción con alertas simuladas"
+        ]
+      ]
+    }
+  ],
+  "topics": {
+    "T01": {
+      "lesson": {
+        "heading": "Vínculo entre ISO y Brooke",
+        "body": "ISO 9241-11 sitúa efectividad, eficiencia y satisfacción en un contexto de uso. Brooke ofrece un instrumento breve de percepción global. En la investigación, el primero organiza la teoría y el segundo genera la medida operacional.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-T01",
+        "question": "¿Un SUS alto acredita eficiencia?",
+        "answer": "Acredita una valoración global favorable según el instrumento aplicado. La eficiencia requiere información como los recursos o el tiempo necesarios para completar una tarea.",
+        "followup": "¿Qué prueba diseñarías?",
+        "reply": "Observaría tareas representativas y registraría finalización, tiempo, errores y ayuda.",
+        "category": "Interpretación",
+        "level": "Intermedia"
+      },
+      "related": [
+        "C03",
+        "M04",
+        "Q02"
+      ]
+    },
+    "T02": {
+      "lesson": {
+        "heading": "Qué aportan los modelos",
+        "body": "TAM permite plantear preguntas sobre aceptación, pero aquí no se midió intención de uso. ML ubica el tipo de tecnología que inspiró las señales de riesgo, pero las alertas del prototipo fueron simuladas.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-T02",
+        "question": "¿Puede el TAM explicar que los directores puntuaran más alto?",
+        "answer": "El informe lo propone como posibilidad interpretativa. El estudio no midió familiaridad, intención de uso ni utilidad percibida como variables independientes.",
+        "followup": "¿Midieron el rendimiento del algoritmo?",
+        "reply": "No se entrenó ni se validó un algoritmo en esta evaluación.",
+        "category": "Interpretación",
+        "level": "Intermedia"
+      },
+      "related": [
+        "F01",
+        "D03",
+        "R02"
+      ]
+    },
+    "T03": {
+      "lesson": {
+        "heading": "Cómo comparar antecedentes",
+        "body": "Primero confirma que la unidad es la misma, luego identifica población, tarea y tipo de producto. Una media de 76,86 con docentes en monitoreo de aulas contextualiza el resultado docente, pero la tarea de seguimiento de deserción difiere.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-T03",
+        "question": "¿Qué antecedente es mejor para defender el resultado docente?",
+        "answer": "Bhattacharya y colaboradores coincide en perfil y SUS. Lo usaría como referencia contextual y explicaría que el propósito y las tareas de sus usuarios fueron distintos.",
+        "followup": "¿Los resultados de Barboza validan tus alertas?",
+        "reply": "Describen su propio modelo y sus datos, no el prototipo evaluado en Celendín.",
+        "category": "Interpretación",
+        "level": "Intermedia"
+      },
+      "related": [
+        "R01",
+        "R02",
+        "Q01"
+      ]
+    }
+  }
+}

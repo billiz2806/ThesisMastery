@@ -1,0 +1,198 @@
+{
+  "source": "Guion_sustentacion_Salazar_Velasquez_15_min.docx",
+  "slides": [
+    {
+      "number": 1,
+      "title": "SUSTENTACIÓN DE TRABAJO DE INVESTIGACIÓN",
+      "time": "0:35",
+      "purpose": "Presentarnos y delimitar desde el inicio qué evaluamos.",
+      "speech": [
+        "Buenos días, miembros del jurado, profesor y compañeros. Mi compañero Rusbel Velasquez Caja y quien les habla, Billy Salazar, vamos a presentar nuestro trabajo de investigación sobre la usabilidad de una aplicación web de apoyo a la prevención de la deserción escolar en Celendín.",
+        "Nos interesaba conocer cómo valoraban la experiencia de uso las personas que tendrían que consultar la información y dar seguimiento a los casos: los docentes y los directores."
+      ],
+      "transition": [
+        "Para entender por qué evaluamos el prototipo, veamos primero qué dificultad buscaba atender."
+      ],
+      "keys": "Saludo · Rusbel y Billy · Aplicación web · Usabilidad percibida."
+    },
+    {
+      "number": 2,
+      "title": "PROBLEMA Y NECESIDAD DEL USUARIO",
+      "time": "1:10",
+      "purpose": "Relacionar la deserción escolar con una necesidad concreta de docentes y directores.",
+      "speech": [
+        "La UNESCO estimó que en 2024 había 273 millones de niños y jóvenes fuera de la escuela. Si nos acercamos a Celendín, los datos del MINEDU muestran que, entre 2023 y 2024, la deserción interanual fue de 0,95 % en primaria y 4,22 % en secundaria. En conjunto, esas cifras muestran la magnitud del problema en su propio contexto.",
+        "En la práctica, un docente o director necesita saber por qué un estudiante requiere atención, quién está a cargo y qué acciones se han realizado. Para eso, debe poder consultar la asistencia y el rendimiento y recuperar el historial del caso.",
+        "En el Perú, Alerta Escuela estima el riesgo y el SIAGIE concentra registros educativos. La dificultad que nos interesó fue cómo usar esa información para sostener el seguimiento dentro de la escuela."
+      ],
+      "transition": [
+        "A partir de esa necesidad, nos preguntamos cómo percibirían ambos perfiles la usabilidad de una aplicación web para ese trabajo."
+      ],
+      "keys": "Magnitud del problema · Celendín · Seguimiento de casos · Alerta Escuela y SIAGIE."
+    },
+    {
+      "number": 3,
+      "title": "PREGUNTA Y OBJETIVOS",
+      "time": "0:45",
+      "purpose": "Mostrar cómo la pregunta se tradujo en cuatro objetivos y una comparación bilateral.",
+      "speech": [
+        "La pregunta fue qué diferencias existían entre docentes y directores de Celendín en la usabilidad percibida de la aplicación web.",
+        "Para responderla, primero describimos cómo valoró el prototipo cada grupo. Luego comparamos los puntajes globales del cuestionario SUS y examinamos si la diferencia era estadísticamente significativa.",
+        "El contraste fue bilateral. Nos interesaba detectar una diferencia en cualquiera de las dos direcciones, porque la pregunta se refería a si las medias diferían."
+      ],
+      "transition": [
+        "Veamos ahora con qué interactuaron los participantes antes de responder el cuestionario."
+      ],
+      "keys": "Docentes · Directores · Comparación descriptiva · Contraste bilateral."
+    },
+    {
+      "number": 4,
+      "title": "VIDEO DEL PRODUCTO EVALUADO",
+      "time": "2:12, incluido el video de 2:02",
+      "purpose": "Mostrar el recorrido de uso y precisar el alcance del prototipo.",
+      "speech": [
+        "Veremos el recorrido del prototipo: consultar la información del estudiante, revisar una alerta simulada y registrar el seguimiento.",
+        "[Reproducir el video. Dejar que se escuche la locución.]"
+      ],
+      "transition": [
+        "Sobre ese recorrido recogimos la valoración de los participantes."
+      ],
+      "keys": "Prototipo interactivo · Datos y alertas simulados · Seguimiento."
+    },
+    {
+      "number": 5,
+      "title": "DISEÑO Y PARTICIPANTES",
+      "time": "1:15",
+      "purpose": "Explicar por qué el diseño responde a la pregunta y hasta dónde permite interpretar los hallazgos.",
+      "speech": [
+        "La investigación fue aplicada porque buscábamos obtener evidencia para orientar mejoras en una aplicación web concreta. Fue cuantitativa porque recogimos la percepción de los participantes mediante puntajes numéricos del SUS.",
+        "El diseño fue no experimental porque observamos las valoraciones sin manipular la variable de estudio. Fue transversal porque recogimos una medición por participante. Y el alcance fue descriptivo-comparativo porque caracterizamos los puntajes de cada grupo y luego examinamos sus diferencias.",
+        "Participaron 30 docentes y 30 directores de instituciones educativas de la provincia de Celendín. Agrupamos a los docentes encargados de la dirección con los directores por la función que ejercían. Los dos grupos se conformaron por disponibilidad y participación voluntaria. Por eso, los resultados se interpretan en el contexto de la muestra evaluada."
+      ],
+      "transition": [
+        "Para entender esos resultados, también importa cómo se realizó la evaluación en cada modalidad."
+      ],
+      "keys": "Finalidad práctica · Puntajes SUS · Una medición por persona · 30 y 30 por conveniencia."
+    },
+    {
+      "number": 6,
+      "title": "PROCEDIMIENTO DE EVALUACIÓN Y ÉTICA",
+      "time": "1:05",
+      "purpose": "Explicar qué hicieron los participantes, cómo se protegieron sus respuestas y qué condiciones variaron.",
+      "speech": [
+        "Invitamos a los participantes por WhatsApp. Su participación fue voluntaria y dieron su consentimiento por ese mismo medio. Durante la evaluación explicamos las tareas y atendimos dudas de navegación. Después recogimos sus valoraciones mediante el SUS.",
+        "En la modalidad presencial, el cuestionario se respondió al terminar la interacción. En la modalidad remota, las sesiones fueron por Zoom y el cuestionario se entregó después. Como la base no registra la modalidad ni el momento de respuesta de cada participante, no podemos estimar cuánto influyeron esas condiciones en los puntajes.",
+        "Trabajamos con códigos anónimos y solo los dos investigadores accedimos a las respuestas individuales. El informe deja constancia de la conformidad del asesor y de la ausencia de un oficio de autorización de la UGEL."
+      ],
+      "transition": [
+        "Rusbel explicará ahora cómo convertimos esas respuestas en un puntaje y cómo lo interpretamos."
+      ],
+      "keys": "Consentimiento · Presencial y remoto · Momento de respuesta · Confidencialidad."
+    },
+    {
+      "number": 7,
+      "title": "INSTRUMENTO Y CALIDAD DE LA MEDICIÓN",
+      "time": "1:10",
+      "purpose": "Explicar qué mide el SUS y qué respalda el alfa obtenido.",
+      "speech": [
+        "Utilizamos la Escala de Usabilidad del Sistema, conocida como SUS. Tomamos como referencia un formulario en español y adaptamos la redacción al uso de la aplicación web. Conservamos los diez ítems, las cinco opciones de respuesta y la regla de puntuación.",
+        "Como el cuestionario alterna afirmaciones positivas y negativas, la corrección orienta todas las respuestas en el mismo sentido. Al sumar y transformar las contribuciones obtenemos un puntaje global de 0 a 100 puntos. Así, 78,7 se expresa en puntos SUS. El 90 % que veremos después sí es una proporción de participantes.",
+        "En los 60 cuestionarios obtuvimos un alfa de Cronbach de 0,838. Ese valor aporta evidencia sobre la consistencia interna en esta muestra. Para saber qué tareas se completaron, cuánto demoraron o dónde se cometieron errores, haría falta observar la interacción directamente."
+      ],
+      "transition": [
+        "Con esa distinción, veamos qué nos dicen los puntajes de los docentes."
+      ],
+      "keys": "SUS adaptado · Puntos frente a porcentajes · Alfa 0,838 · Percepción global."
+    },
+    {
+      "number": 8,
+      "title": "RESULTADO Y DISCUSIÓN DEL PRIMER GRUPO",
+      "time": "1:10",
+      "purpose": "Explicar qué muestra la distribución de docentes y qué se puede aprender de las valoraciones marginales.",
+      "speech": [
+        "[Señalar el gráfico.] Entre los docentes, la media fue de 78,7 puntos y la mediana de 78,8. La cercanía entre ambas medidas ayuda a ubicar el centro de las respuestas. Al mirar la distribución, vemos que 27 de 30 docentes calificaron la usabilidad como buena o excelente. Los otros tres quedaron en el nivel marginal.",
+        "Esto nos da una valoración favorable del conjunto y una razón concreta para observar las tareas en una siguiente prueba. Con las respuestas del SUS sabemos que hubo experiencias menos favorables, pero no en qué paso surgió la dificultad.",
+        "Bhattacharya y colaboradores reportaron 76,86 puntos con docentes que evaluaron una herramienta para monitorear aulas. La cercanía de los puntajes sirve como contexto, considerando que aquí se evaluaron tareas de seguimiento escolar."
+      ],
+      "transition": [
+        "En los directores encontramos también una valoración favorable. Veamos cómo se distribuyó."
+      ],
+      "keys": "Media y mediana próximas · 27 de 30 · Tres valoraciones marginales · Antecedente con otras tareas."
+    },
+    {
+      "number": 9,
+      "title": "RESULTADO Y DISCUSIÓN DEL SEGUNDO GRUPO",
+      "time": "1:05",
+      "purpose": "Interpretar los puntajes de los directores y evitar atribuir la ventaja a causas que no se midieron.",
+      "speech": [
+        "En los directores, la media fue de 82,6 puntos y la mediana de 83,8. Con los puntos de corte adoptados en el estudio, la media se ubicó en el nivel excelente. En total, 29 de 30 directores calificaron la usabilidad como buena o excelente y uno quedó en el nivel marginal.",
+        "Como referencia, Escobar y colaboradores informaron 82 puntos SUS en una aplicación educativa móvil. En ese estudio, quienes respondieron eran estudiantes y utilizaban la aplicación para aprender. Aquí evaluamos el seguimiento escolar desde el perfil directivo.",
+        "Es posible plantear que la familiaridad con las funciones de monitoreo influyera en la valoración, pero esa familiaridad no se midió. Lo que sí podemos hacer es comparar los puntajes que obtuvimos."
+      ],
+      "transition": [
+        "Pongamos ahora ambos grupos en el mismo gráfico para distinguir la diferencia observada de la evidencia estadística."
+      ],
+      "keys": "Media de 82,6 · 29 de 30 · Antecedente con estudiantes · Causa sin evaluar."
+    },
+    {
+      "number": 10,
+      "title": "COMPARACIÓN Y DISCUSIÓN DE LAS DIFERENCIAS",
+      "time": "1:55",
+      "purpose": "Explicar la diferencia observada, la incertidumbre de la estimación y el alcance del contraste.",
+      "speech": [
+        "[Señalar el gráfico conjunto.] Los puntajes de los directores se sitúan algo más arriba y los dos grupos muestran una dispersión semejante. Al comparar las medias, la diferencia observada fue de 3,92 puntos SUS a favor de los directores.",
+        "Para saber qué respaldo tenía esa diferencia, aplicamos una prueba t bilateral para muestras independientes. Antes examinamos la normalidad y la homogeneidad de varianzas. El contraste dio t de 1,90, con 58 grados de libertad, y un valor p de 0,063. Como fijamos el umbral en 0,05, la evidencia fue insuficiente para rechazar la hipótesis nula.",
+        "[Pausa breve.] El intervalo de confianza del 95 %, de menos 0,22 a 8,05 puntos, es lo más útil para interpretar el resultado. Incluye el cero y también admite una ventaja de varios puntos para los directores. La diferencia estimada fue positiva, pero quedó incertidumbre sobre su magnitud. Por eso tampoco podemos afirmar que ambos perfiles sean equivalentes.",
+        "Hay dos condiciones que limitan la lectura. La muestra se seleccionó por conveniencia y la base no permite identificar si dos participantes compartían institución o sesión. En consecuencia, no pudimos examinar una posible dependencia entre sus respuestas. El resultado se interpreta dentro de esas condiciones."
+      ],
+      "transition": [
+        "Con esa distinción entre lo observado y lo que el contraste permite afirmar, podemos responder los cuatro objetivos."
+      ],
+      "keys": "+3,92 en directores · p = 0,063 · Intervalo incluye cero · Equivalencia sin establecer."
+    },
+    {
+      "number": 11,
+      "title": "CONCLUSIONES",
+      "time": "0:55",
+      "purpose": "Responder los objetivos sin repetir la tabla de resultados y delimitar el alcance del estudio.",
+      "speech": [
+        "Los dos primeros objetivos mostraron que docentes y directores valoraron favorablemente la usabilidad del prototipo. Según los cortes adoptados, la media de docentes se ubicó en el nivel bueno y la de directores en el nivel excelente.",
+        "Para el tercer objetivo, la comparación descriptiva mostró un puntaje promedio mayor en los directores. Para el cuarto, el contraste indicó que la evidencia era insuficiente para establecer una diferencia estadísticamente significativa.",
+        "Estas conclusiones corresponden a la experiencia percibida al usar un prototipo con alertas simuladas. Evaluar la precisión de las alertas o su efecto sobre la deserción requeriría otro estudio."
+      ],
+      "transition": [
+        "Esa es la base para decidir qué conviene comprobar en la siguiente evaluación."
+      ],
+      "keys": "Valoración favorable · Directores por encima en la muestra · Diferencia no significativa · Alcance del prototipo."
+    },
+    {
+      "number": 12,
+      "title": "RECOMENDACIONES Y SIGUIENTE EVALUACIÓN",
+      "time": "0:55",
+      "purpose": "Mostrar cómo los resultados orientan el trabajo siguiente y cerrar con el aporte de la investigación.",
+      "speech": [
+        "El siguiente paso es observar a docentes y directores mientras realizan las tareas. Registraría qué logran completar, cuánto tiempo les toma, qué errores cometen y cuándo necesitan ayuda. Con esa evidencia se pueden ajustar las pantallas y volver a aplicar el SUS.",
+        "Para un piloto posterior, proponemos incluir instituciones de distintas zonas, registrar las condiciones de evaluación y coordinar con el MINEDU y la UGEL cualquier intercambio de datos por canales autorizados.",
+        "[Mirar al jurado.] El aporte del estudio es una línea base de usabilidad percibida en Celendín. Ya sabemos cómo valoraron el prototipo los dos perfiles evaluados. El paso siguiente es comprobar cómo realizan las tareas y dónde conviene mejorar el diseño."
+      ],
+      "transition": [
+        "Con esto concluimos la presentación."
+      ],
+      "keys": "Observar tareas · Ajustar y volver a medir · Piloto · Línea base."
+    },
+    {
+      "number": 13,
+      "title": "GRACIAS",
+      "time": "hasta 0:18",
+      "purpose": "Cerrar la exposición y ceder la palabra al jurado.",
+      "speech": [
+        "Muchas gracias por su atención. Quedamos atentos a sus preguntas.",
+        "[Pausa. Mirar al jurado.]"
+      ],
+      "transition": [
+        "Dejar la lámina visible mientras el jurado toma la palabra."
+      ],
+      "keys": "Agradecer · Ceder la palabra."
+    }
+  ]
+}

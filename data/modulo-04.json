@@ -1,0 +1,206 @@
+{
+  "id": 4,
+  "name": "Metodología",
+  "concepts": [
+    "Investigación aplicada",
+    "Enfoque cuantitativo",
+    "Diseño no experimental",
+    "Corte transversal",
+    "Alcance descriptivo-comparativo",
+    "Conveniencia",
+    "Unidad de análisis",
+    "Validez",
+    "Consistencia interna",
+    "Consentimiento",
+    "Anonimización"
+  ],
+  "essentials": [
+    [
+      "Muestra",
+      "30 docentes + 30 directores",
+      "Metodología"
+    ],
+    [
+      "Aplicación remota",
+      "3 sesiones de 30–40 min",
+      "Metodología"
+    ],
+    [
+      "Alfa global",
+      "0,838",
+      "Metodología y Anexo 8"
+    ]
+  ],
+  "panels": [
+    {
+      "kind": "matrix",
+      "title": "Decisiones metodológicas y alternativas",
+      "source": "Informe, Metodología, Anexo 5 y Discusión",
+      "columns": [
+        "Decisión",
+        "Qué hizo posible",
+        "Límite o alternativa"
+      ],
+      "rows": [
+        [
+          "Aplicada y cuantitativa",
+          "Usar puntajes para orientar el desarrollo de un prototipo concreto",
+          "Entrevistas posteriores podrían explicar dificultades que el SUS no localiza"
+        ],
+        [
+          "No experimental y transversal",
+          "Medir la percepción en perfiles existentes en un solo momento",
+          "Un diseño longitudinal examinaría cambios; una manipulación experimental respondería otra pregunta"
+        ],
+        [
+          "Descriptivo-comparativa",
+          "Resumir cada grupo y contrastar medias",
+          "Un estudio de equivalencia exigiría un margen definido y precisión adecuada"
+        ],
+        [
+          "Selección por conveniencia",
+          "Captar participantes disponibles y voluntarios",
+          "Muestreo probabilístico si hay marco y se busca mayor representatividad"
+        ],
+        [
+          "Tamaño de 30 por perfil",
+          "Comparar grupos equilibrados con los recursos disponibles",
+          "No se documentó cálculo a priori de tamaño; en el futuro justificar por precisión"
+        ],
+        [
+          "Medición global SUS",
+          "Comparar una medida común tras interactuar",
+          "Observación de tareas para medir desempeño y documentar problemas"
+        ],
+        [
+          "Prueba t bilateral",
+          "Examinar diferencias de medias en ambas direcciones",
+          "Requiere examinar supuestos; independencia sin verificar por datos faltantes"
+        ]
+      ]
+    },
+    {
+      "kind": "flow",
+      "title": "De la invitación al análisis",
+      "source": "Informe, metodología y Anexos 2–4 y 8",
+      "items": [
+        [
+          "Convocar",
+          "Contacto por WhatsApp, disponibilidad y consentimiento voluntario.",
+          "M03"
+        ],
+        [
+          "Interactuar",
+          "Sesiones guiadas: acceso, notas, asistencia, riesgos y seguimiento.",
+          "D02"
+        ],
+        [
+          "Medir",
+          "SUS presencial al final y remoto con entrega posterior.",
+          "M04"
+        ],
+        [
+          "Procesar",
+          "Códigos anónimos, recodificación y análisis en jamovi.",
+          "R03"
+        ],
+        [
+          "Comparar",
+          "Descriptivos, supuestos, contraste t, IC y d.",
+          "R04"
+        ]
+      ]
+    },
+    {
+      "kind": "instrument",
+      "title": "Instrumento aplicado y decisiones de medición",
+      "source": "Informe, Anexo 2 y metodología [15], [41]"
+    }
+  ],
+  "topics": {
+    "M01": {
+      "lesson": {
+        "heading": "Justificación por componente",
+        "body": "Aplicada es el propósito de orientar mejoras. Cuantitativa es la forma de medir y comparar. No experimental indica que no se manipuló el perfil. Transversal identifica una medición por persona. Descriptivo-comparativa separa el resumen de cada perfil de la comparación posterior.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-M01",
+        "question": "¿Por qué no un experimento?",
+        "answer": "La pregunta compara valoraciones de dos funciones existentes. Manipular una condición o medir cambio antes y después habría respondido a otra pregunta.",
+        "followup": "¿Qué habría que hacer para medir cambio?",
+        "reply": "Definir una intervención y un diseño temporal, con mediciones y control acordes al objetivo.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "C01",
+        "M02",
+        "R04"
+      ]
+    },
+    "M02": {
+      "lesson": {
+        "heading": "Población, unidad y muestra",
+        "body": "El informe delimita la población por función e instituciones de la provincia, sin un tamaño poblacional reportado. La unidad de análisis es el participante. La muestra constó de 60 personas disponibles que interactuaron, consintieron y completaron el SUS.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-M02",
+        "question": "¿Por qué 30 por grupo?",
+        "answer": "Fue el tamaño alcanzado por disponibilidad y participación voluntaria. La comparación fue posible, pero la precisión del intervalo y la representatividad deben interpretarse con cautela.",
+        "followup": "¿Usaron una fórmula de cálculo previo?",
+        "reply": "El informe documenta la restricción de recursos y una sensibilidad discutida después.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "M01",
+        "R05",
+        "J02"
+      ]
+    },
+    "M03": {
+      "lesson": {
+        "heading": "Modalidad, seguridad de la evidencia y ética",
+        "body": "El informe diferencia presencial y Zoom. El cuestionario presencial se completó al finalizar y el remoto se entregó después. El registro no permite ajustar por modalidad o momento. Se documentaron consentimiento, anonimización y acceso reservado a respuestas.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-M03",
+        "question": "¿La conformidad del asesor reemplaza el oficio de la UGEL?",
+        "answer": "El informe registra conformidad del asesor y ausencia de oficio de la UGEL. La participación se sustentó en consentimiento individual y voluntario, con resguardo de las respuestas.",
+        "followup": "¿Qué documentarías en una réplica?",
+        "reply": "Sesión, modalidad, intervalo de respuesta, versión, condiciones de reclutamiento y permisos institucionales aplicables.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "M04",
+        "D02",
+        "J02"
+      ]
+    },
+    "M04": {
+      "lesson": {
+        "heading": "Adaptación, validez y consistencia",
+        "body": "Se mantuvieron formato, cantidad de ítems y puntuación de Brooke usando el formulario español como referencia. Se adaptó la redacción para el prototipo, incluido el ítem 6. El alfa 0,838 se calculó para las 60 respuestas y respalda consistencia interna. La referencia previa no sustituye una validación propia de cada propiedad tras adaptar el instrumento.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-M04",
+        "question": "¿Por qué no reportaste un alfa por grupo?",
+        "answer": "El informe presenta el alfa de la muestra completa; no ofrece estimaciones separadas. El valor global tampoco prueba equivalencia de medición entre perfiles.",
+        "followup": "¿Qué mide una respuesta SUS?",
+        "reply": "Usabilidad percibida global en el contexto de uso evaluado.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "C03",
+        "R03",
+        "T01"
+      ]
+    }
+  }
+}

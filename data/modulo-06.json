@@ -1,0 +1,441 @@
+{
+  "id": 6,
+  "name": "Resultados y estadística",
+  "concepts": [
+    "Puntaje SUS",
+    "Media",
+    "Mediana",
+    "Desviación estándar",
+    "Frecuencia",
+    "Porcentaje",
+    "Normalidad",
+    "Homogeneidad de varianzas",
+    "Independencia",
+    "Prueba t bilateral",
+    "Intervalo de confianza",
+    "Tamaño del efecto",
+    "Potencia"
+  ],
+  "essentials": [
+    [
+      "Media docentes",
+      "78,7 puntos SUS",
+      "Tablas IV–V"
+    ],
+    [
+      "Media directores",
+      "82,6 puntos SUS",
+      "Tablas VI–VII"
+    ],
+    [
+      "Contraste",
+      "t(58) = 1,90; p = 0,063",
+      "Tabla XI"
+    ],
+    [
+      "Diferencia y precisión",
+      "+3,92; IC 95 % [−0,22; 8,05]",
+      "Tabla XI"
+    ],
+    [
+      "Magnitud",
+      "d de Cohen = 0,489",
+      "Tabla XI"
+    ]
+  ],
+  "panels": [
+    {
+      "kind": "bars",
+      "title": "Medias SUS de los perfiles",
+      "source": "Informe, Tablas IV, VI y VIII; Figura I",
+      "max": 100,
+      "unit": "puntos SUS",
+      "series": [
+        [
+          "Docentes",
+          78.7
+        ],
+        [
+          "Directores",
+          82.6
+        ]
+      ],
+      "note": "Escala compartida de 0 a 100. La diferencia descriptiva no establece por sí sola una diferencia estadísticamente significativa."
+    },
+    {
+      "kind": "bars",
+      "title": "Valoraciones buenas o excelentes",
+      "source": "Informe, Tablas V y VII",
+      "max": 100,
+      "unit": "%",
+      "series": [
+        [
+          "Docentes",
+          90
+        ],
+        [
+          "Directores",
+          96.7
+        ]
+      ],
+      "note": "Estos porcentajes se refieren a participantes de cada grupo. Son distintos de las medias en puntos SUS."
+    },
+    {
+      "kind": "matrix",
+      "title": "Tabla I · Edad",
+      "source": "Informe, cap. III, Tabla I",
+      "columns": [
+        "Edad",
+        "Docentes (n; %)",
+        "Directores (n; %)"
+      ],
+      "rows": [
+        [
+          "20–29",
+          "0; 0,0 %",
+          "1; 3,3 %"
+        ],
+        [
+          "30–39",
+          "0; 0,0 %",
+          "1; 3,3 %"
+        ],
+        [
+          "40–49",
+          "7; 23,3 %",
+          "15; 50,0 %"
+        ],
+        [
+          "50–59",
+          "16; 53,3 %",
+          "11; 36,7 %"
+        ],
+        [
+          "60 o más",
+          "7; 23,3 %",
+          "2; 6,7 %"
+        ]
+      ]
+    },
+    {
+      "kind": "matrix",
+      "title": "Tabla II · Experiencia laboral",
+      "source": "Informe, cap. III, Tabla II",
+      "columns": [
+        "Años",
+        "Docentes (n; %)",
+        "Directores (n; %)"
+      ],
+      "rows": [
+        [
+          "0–5",
+          "0; 0,0 %",
+          "1; 3,3 %"
+        ],
+        [
+          "6–10",
+          "2; 6,7 %",
+          "1; 3,3 %"
+        ],
+        [
+          "11–15",
+          "7; 23,3 %",
+          "1; 3,3 %"
+        ],
+        [
+          "16–20",
+          "5; 16,7 %",
+          "14; 46,7 %"
+        ],
+        [
+          "21 o más",
+          "16; 53,3 %",
+          "13; 43,3 %"
+        ]
+      ]
+    },
+    {
+      "kind": "matrix",
+      "title": "Tabla III · Escala magisterial",
+      "source": "Informe, cap. III, Tabla III",
+      "columns": [
+        "Escala",
+        "Docentes (n; %)",
+        "Directores (n; %)"
+      ],
+      "rows": [
+        [
+          "I",
+          "0; 0,0 %",
+          "11; 36,7 %"
+        ],
+        [
+          "II",
+          "0; 0,0 %",
+          "2; 6,7 %"
+        ],
+        [
+          "III",
+          "4; 13,3 %",
+          "7; 23,3 %"
+        ],
+        [
+          "IV",
+          "6; 20,0 %",
+          "4; 13,3 %"
+        ],
+        [
+          "V",
+          "11; 36,7 %",
+          "6; 20,0 %"
+        ],
+        [
+          "VI",
+          "6; 20,0 %",
+          "0; 0,0 %"
+        ],
+        [
+          "VII",
+          "3; 10,0 %",
+          "0; 0,0 %"
+        ]
+      ]
+    },
+    {
+      "kind": "matrix",
+      "title": "Tablas IV–VIII · Puntajes y categorías",
+      "source": "Informe, cap. III, Tablas IV–VIII y Anexo 7, Cuadro 6",
+      "columns": [
+        "Indicador",
+        "Docentes (n = 30)",
+        "Directores (n = 30)"
+      ],
+      "rows": [
+        [
+          "Media SUS (presentación)",
+          "78,7",
+          "82,6"
+        ],
+        [
+          "Mediana SUS (Cuadro 6)",
+          "78,75",
+          "83,75"
+        ],
+        [
+          "Desviación estándar",
+          "8,11",
+          "7,89"
+        ],
+        [
+          "Rango",
+          "65–97,5",
+          "67,5–97,5"
+        ],
+        [
+          "Excelente",
+          "10; 33,3 %",
+          "16; 53,3 %"
+        ],
+        [
+          "Bueno",
+          "17; 56,7 %",
+          "13; 43,3 %"
+        ],
+        [
+          "Marginal",
+          "3; 10,0 %",
+          "1; 3,3 %"
+        ],
+        [
+          "No aceptable",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "kind": "matrix",
+      "title": "Tablas IX–XI · Supuestos y contraste",
+      "source": "Informe, cap. III, Tablas IX–XI y Anexo 7, Cuadro 6",
+      "columns": [
+        "Prueba",
+        "Resultado",
+        "Qué permite interpretar"
+      ],
+      "rows": [
+        [
+          "Shapiro-Wilk, docentes",
+          "W = 0,964; p = 0,384",
+          "La prueba no detectó desviación estadísticamente significativa de la normalidad"
+        ],
+        [
+          "Shapiro-Wilk, directores",
+          "W = 0,964; p = 0,395",
+          "La prueba no detectó desviación estadísticamente significativa de la normalidad"
+        ],
+        [
+          "Levene",
+          "F(1,58) = 0,00559; p = 0,941",
+          "No se detectó diferencia estadísticamente significativa en las varianzas"
+        ],
+        [
+          "t de Student bilateral",
+          "t(58) = 1,89533; p = 0,06304",
+          "No se rechaza H₀ con α = 0,05"
+        ],
+        [
+          "IC 95 % y d de Cohen",
+          "[−0,220; 8,05]; d = 0,489",
+          "El intervalo incluye cero; d expresa magnitud estandarizada"
+        ]
+      ]
+    },
+    {
+      "kind": "formulas",
+      "title": "Del cuestionario al contraste",
+      "source": "Informe, metodología, Tablas IV–XI y Anexos 2 y 8; desarrollo algebraico complementario",
+      "items": [
+        [
+          "SUS por participante",
+          "SUS = 2,5 × Σ contribuciones",
+          "Impares: x − 1. Pares: 5 − x. Las contribuciones se suman. El Anexo 8 reporta verificación de los 60 puntajes."
+        ],
+        [
+          "Porcentaje favorable",
+          "100 × (buenos + excelentes) / n",
+          "Docentes: 100 × 27/30 = 90 %. Directores: 100 × 29/30 ≈ 96,7 %. Es un porcentaje de personas."
+        ],
+        [
+          "Diferencia de medias",
+          "Δ = media directores − media docentes",
+          "Con las medias publicadas a dos decimales, 82,58 − 78,67 = 3,91 por redondeo intermedio. La Tabla XI reporta 3,92 a partir del cálculo con la precisión de los datos."
+        ],
+        [
+          "t agrupada",
+          "t = Δ / (sₚ × √(1/nD + 1/nR))",
+          "sₚ² = [(nD−1)sD² + (nR−1)sR²] / (nD+nR−2). Con DE publicadas, sₚ ≈ 8,00 y el error estándar ≈ 2,07. El cociente aproxima t ≈ 1,90."
+        ],
+        [
+          "Intervalo y tamaño del efecto",
+          "IC = Δ ± t crítico × error estándar; d = Δ / sₚ",
+          "Con valores redondeados se aproxima el intervalo publicado y d ≈ 0,49. El intervalo original describe incertidumbre de la diferencia; d la expresa en unidades de dispersión."
+        ],
+        [
+          "Alfa de Cronbach",
+          "α = k/(k−1) × (1 − Σ varianzas de ítems / varianza del total)",
+          "k = 10. Para reproducir 0,838 se necesitan las respuestas y la recodificación indicada. La tabla publicada informa la verificación del equipo. Esta aplicación no reconstruye respuestas individuales."
+        ]
+      ]
+    }
+  ],
+  "topics": {
+    "R01": {
+      "lesson": {
+        "heading": "Interpretación docente",
+        "body": "Media y mediana se sitúan cerca de 79 puntos. Las 27 valoraciones favorables se obtienen al sumar 10 excelentes y 17 buenas. Tres fueron marginales. El puntaje agregado señala dónde conviene profundizar, sin identificar una pantalla o tarea concreta.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-R01",
+        "question": "¿Qué dices de los tres casos marginales?",
+        "answer": "Son evidencia de experiencias menos favorables, aun con una media buena. La medida es global, por lo que sería útil observar qué ocurrió en las tareas de una evaluación posterior.",
+        "followup": "¿90 es el puntaje del grupo?",
+        "reply": "Es el porcentaje de docentes en las categorías buena y excelente. La media fue 78,7 puntos.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "T03",
+        "R03",
+        "R04",
+        "Q01"
+      ]
+    },
+    "R02": {
+      "lesson": {
+        "heading": "Interpretación directiva",
+        "body": "Media de 82,6 y mediana 83,75; 16 excelentes, 13 buenos y un marginal. La media supera el corte adoptado de excelente, mientras 96,7 % representa el conjunto de buenos y excelentes.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-R02",
+        "question": "¿Todos los directores valoraron excelente?",
+        "answer": "No. La media grupal cae en ese nivel, pero en la distribución individual 16 de 30 fueron excelentes.",
+        "followup": "¿Fue significativamente mayor?",
+        "reply": "La diferencia descriptiva fue positiva; el contraste bilateral arrojó p = 0,063.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "T03",
+        "R03",
+        "R04",
+        "Q01"
+      ]
+    },
+    "R03": {
+      "lesson": {
+        "heading": "Puntuar antes de clasificar",
+        "body": "Cada ítem aporta de 0 a 4 tras orientar la escala. La suma varía entre 0 y 40; multiplicar por 2,5 da el SUS. El estudio usa cortes de referencia: excelente > 80,2; bueno 68 a 80,2; marginal 51 a 67,9; no aceptable < 51.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-R03",
+        "question": "¿Por qué inviertes los pares?",
+        "answer": "Su sentido es negativo. Restar la respuesta de 5 orienta la contribución en el mismo sentido que los impares.",
+        "followup": "¿SUS es un porcentaje?",
+        "reply": "No. Son puntos de una escala transformada de 0 a 100.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "M04",
+        "C03",
+        "R05"
+      ]
+    },
+    "R04": {
+      "lesson": {
+        "heading": "Qué prueba se aplicó y qué quedó abierto",
+        "body": "Se empleó t bilateral con varianzas iguales. Shapiro-Wilk y Levene orientan supuestos de distribución y varianzas, pero los datos no permiten comprobar agrupación por institución o sesión. El IC y d ayudan a interpretar magnitud e incertidumbre.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-R04",
+        "question": "¿Cómo interpretas p = 0,063?",
+        "answer": "A α = 0,05, los datos no aportaron evidencia suficiente para rechazar la igualdad de medias. No es la probabilidad de que la hipótesis nula sea verdadera.",
+        "followup": "¿Y si te preguntan si son equivalentes?",
+        "reply": "No se fijó un margen de equivalencia; el intervalo incluye diferencias positivas de varios puntos.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "C02",
+        "M01",
+        "Q01",
+        "J02"
+      ]
+    },
+    "R05": {
+      "lesson": {
+        "heading": "Separar cálculos y alcances",
+        "body": "La caracterización de edad, experiencia y escala muestra composición. Las medidas de centro y dispersión resumen SUS. La t, el IC y d usan el contraste sobre puntajes. Los perfiles de edad y experiencia no se analizaron aquí como causas de la diferencia.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-R05",
+        "question": "¿Puedes reproducir todo desde los resúmenes?",
+        "answer": "Con medias, tamaños y desviaciones publicados puedo aproximar t, IC y d. La normalidad y el alfa requieren datos individuales o respuestas por ítem; los estadísticos oficiales se toman del informe.",
+        "followup": "¿El 80 % es la potencia para el d que observaste?",
+        "reply": "La discusión lo vincula a un efecto de aproximadamente 0,74 bajo los supuestos declarados.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "R04",
+        "M02",
+        "M04"
+      ]
+    }
+  }
+}

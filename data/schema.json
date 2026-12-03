@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Inventario académico de Thesis Mastery",
+  "type": "object",
+  "required": [
+    "fase",
+    "fuentes",
+    "titulo",
+    "mapa",
+    "modulos",
+    "nodos",
+    "objetivos",
+    "instrumento",
+    "anexos",
+    "referenciasInforme",
+    "incidencias",
+    "pendientes"
+  ],
+  "properties": {
+    "fase": {
+      "type": "integer",
+      "const": 1
+    },
+    "titulo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fuentes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "mapa": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "modulos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "nombre"
+        ],
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 8
+          },
+          "nombre": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "nodos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "modulo",
+          "titulo",
+          "categoria",
+          "fuente",
+          "contenido"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z][0-9]{2}$"
+          },
+          "modulo": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 8
+          },
+          "titulo": {
+            "type": "string"
+          },
+          "categoria": {
+            "enum": [
+              "Documentado",
+              "Interpretación",
+              "Fundamento complementario",
+              "Pendiente de verificar"
+            ]
+          },
+          "fuente": {
+            "type": "string"
+          },
+          "contenido": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "objetivos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "texto",
+          "tabla",
+          "lamina"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^OE[1-4]$"
+          },
+          "texto": {
+            "type": "string"
+          },
+          "tabla": {
+            "type": "string"
+          },
+          "lamina": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "instrumento": {
+      "type": "object",
+      "required": [
+        "fuente",
+        "items"
+      ],
+      "properties": {
+        "fuente": {
+          "type": "string"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "numero",
+              "texto"
+            ],
+            "properties": {
+              "numero": {
+                "type": "integer"
+              },
+              "texto": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "anexos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "referenciasInforme": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "incidencias": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "tema",
+          "observacion",
+          "tratamiento"
+        ]
+      }
+    },
+    "pendientes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

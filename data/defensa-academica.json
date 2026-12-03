@@ -1,0 +1,115 @@
+[
+  {
+    "id": "E01",
+    "level": "Experta",
+    "refs": [
+      "F03",
+      "F02"
+    ],
+    "question": "¿Por qué la diapositiva muestra 2020 si la fuente original habla de alrededor de 2000?",
+    "answer": "El año de publicación y el periodo analizado son distintos. La fuente original sitúa ese rango alrededor del año 2000 para ocho países.",
+    "followup": "¿Qué harías con la inconsistencia?",
+    "reply": "La reconocería y citaría la fuente original con su periodo y alcance.",
+    "source": "Introducción [3]; lámina 2; guion, precisiones previas; Espíndola y León (2002).",
+    "category": "Interpretación"
+  },
+  {
+    "id": "E02",
+    "level": "Experta",
+    "refs": [
+      "M04",
+      "C03"
+    ],
+    "question": "¿Puedo comparar el alfa de la lámina con el alfa propio como si fueran de la misma muestra?",
+    "answer": "Son resultados de muestras distintas. El informe documenta un alfa global propio de 0,838. El 0,812 corresponde a la validación publicada de la versión española del SUS.",
+    "followup": "¿El alfa propio valida el cambio en el ítem 6?",
+    "reply": "Aporta información sobre consistencia interna. La validez del contenido adaptado requiere evidencia específica.",
+    "source": "Metodología y Anexos 2 y 8; lámina 7; Sevilla-Gonzalez et al. [41], doi:10.2196/21161.",
+    "category": "Interpretación"
+  },
+  {
+    "id": "E03",
+    "level": "Experta",
+    "refs": [
+      "R04",
+      "R05"
+    ],
+    "question": "Si restas las medias de la lámina, ¿por qué no obtienes exactamente 3,92?",
+    "answer": "Las medias en la lámina se muestran con un solo decimal. La diferencia se calculó con mayor precisión y se reporta en la Tabla XI.",
+    "followup": "¿Las medias con dos decimales dan exactitud total?",
+    "reply": "También están redondeadas, por lo que su resta es una aproximación.",
+    "source": "Tablas VIII y XI; Anexo 7, Cuadro 6.",
+    "category": "Interpretación"
+  },
+  {
+    "id": "E04",
+    "level": "Experta",
+    "refs": [
+      "J02",
+      "M02",
+      "R04"
+    ],
+    "question": "¿Qué cambia si varias personas pertenecen a una misma institución?",
+    "answer": "Sus valoraciones podrían compartir características del contexto. El informe no conserva identificadores de institución ni sesión para comprobar esa dependencia.",
+    "followup": "¿Cambiarías automáticamente de prueba?",
+    "reply": "Primero registraría esa estructura y decidiría el análisis según el diseño y la cantidad de instituciones.",
+    "source": "Metodología y discusión; Tablas IX–XI.",
+    "category": "Interpretación"
+  },
+  {
+    "id": "E05",
+    "level": "Avanzada",
+    "refs": [
+      "D01",
+      "M02"
+    ],
+    "question": "¿Participaron 66 personas si sumamos entrevistas y cuestionarios?",
+    "answer": "Son recuentos de dos actividades: seis entrevistas para empatizar y 60 cuestionarios SUS. El informe desconoce si hubo participantes comunes.",
+    "followup": "¿Qué se concluye de las entrevistas?",
+    "reply": "Sirvieron para identificar necesidades y orientar requerimientos.",
+    "source": "Anexo 7, etapas Empatizar y Evaluar.",
+    "category": "Interpretación"
+  },
+  {
+    "id": "E06",
+    "level": "Experta",
+    "refs": [
+      "D03",
+      "T02"
+    ],
+    "question": "¿Qué evidencia separa el prototipo de una solución productiva?",
+    "answer": "La navegación y el SUS están documentados. La arquitectura, la interoperabilidad y la operación institucional requieren pruebas propias.",
+    "followup": "¿La alerta del video valida la predicción?",
+    "reply": "El video muestra una alerta simulada.",
+    "source": "Anexo 7, Arquitectura y Alcance de las pruebas; lámina 4.",
+    "category": "Interpretación"
+  },
+  {
+    "id": "E07",
+    "level": "Avanzada",
+    "refs": [
+      "Q02",
+      "T01"
+    ],
+    "question": "¿Cómo demostrarías que otra versión mejora el desempeño?",
+    "answer": "Con tareas equivalentes y una versión identificable, registraría finalización, tiempo, errores y ayudas. Aplicaría SUS para complementar la percepción.",
+    "followup": "¿Qué registrarías de cada sesión?",
+    "reply": "Modalidad, institución codificada, versión, tiempo hasta el SUS e incidencias.",
+    "source": "Recomendaciones; Anexo 7, Protocolo futuro.",
+    "category": "Interpretación"
+  },
+  {
+    "id": "E08",
+    "level": "Experta",
+    "refs": [
+      "M03",
+      "J02"
+    ],
+    "question": "¿Qué alcance tiene el consentimiento cuando la convocatoria pasa por el ámbito profesional de un investigador?",
+    "answer": "El informe documenta consentimiento voluntario individual y acceso restringido a respuestas. También indica que no puede acreditar una explicación específica sobre ausencia de consecuencias ante una negativa.",
+    "followup": "¿Qué mejorarías?",
+    "reply": "Documentaría claramente la voluntariedad y las condiciones institucionales aplicables.",
+    "source": "Metodología, consideraciones éticas; Anexo 3; lámina 6.",
+    "category": "Interpretación"
+  }
+]

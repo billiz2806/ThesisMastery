@@ -1,0 +1,168 @@
+{
+  "id": 7,
+  "name": "Discusión y conclusiones",
+  "concepts": [
+    "Trazabilidad",
+    "Generalización",
+    "Validez externa",
+    "Línea base",
+    "Limitaciones",
+    "Piloto",
+    "Trabajo futuro"
+  ],
+  "essentials": [
+    [
+      "Aporte",
+      "Línea base de usabilidad percibida",
+      "Conclusiones y lámina 12"
+    ],
+    [
+      "Próxima evaluación",
+      "Tareas observadas y nueva aplicación del SUS",
+      "Recomendaciones y Anexo 7"
+    ]
+  ],
+  "panels": [
+    {
+      "kind": "matrix",
+      "title": "Del objetivo a la recomendación",
+      "source": "Informe, Tablas IV–XI, Discusión, Conclusiones y Recomendaciones",
+      "columns": [
+        "Objetivo",
+        "Procedimiento y evidencia",
+        "Resultado y conclusión",
+        "Recomendación vinculada"
+      ],
+      "rows": [
+        [
+          "OE1 Docentes",
+          "SUS, Tablas IV–V",
+          "78,7 puntos de media y 90 % favorable; tres marginales",
+          "Observar tareas docentes para identificar dificultades específicas"
+        ],
+        [
+          "OE2 Directores",
+          "SUS, Tablas VI–VII",
+          "82,6 puntos y 96,7 % favorable; un marginal",
+          "Estudiar recorridos directivos e incluir el contexto institucional"
+        ],
+        [
+          "OE3 Comparación",
+          "Descriptivos, Tabla VIII y Figura I",
+          "+3,92 puntos y dispersión semejante; diferencia observada",
+          "Registrar condiciones de uso para contextualizar comparaciones posteriores"
+        ],
+        [
+          "OE4 Contraste",
+          "Prueba t, Tablas IX–XI",
+          "p = 0,063 e IC incluye cero; evidencia insuficiente de diferencia",
+          "Justificar la muestra por precisión y registrar sesión, modalidad e institución"
+        ]
+      ]
+    },
+    {
+      "kind": "flow",
+      "title": "Plan de validación posterior",
+      "source": "Informe, Recomendaciones y Anexo 7, protocolo propuesto",
+      "items": [
+        [
+          "Preparar",
+          "Versión estable, casos ficticios comunes, criterios de éxito, documentación y consentimiento.",
+          "D03"
+        ],
+        [
+          "Observar",
+          "Finalización, tiempo, errores, ayuda y comprensión de alertas.",
+          "Q02"
+        ],
+        [
+          "Contrastar",
+          "Aplicar SUS con intervalo comparable y registrar modalidad, institución y sesión.",
+          "M03"
+        ],
+        [
+          "Iterar",
+          "Ajustar el diseño, repetir tareas y considerar piloto institucional autorizado.",
+          "Q02"
+        ]
+      ]
+    },
+    {
+      "kind": "matrix",
+      "title": "Límites que afectan cada afirmación",
+      "source": "Informe, Discusión, Anexos 7–8 y Conclusiones",
+      "columns": [
+        "Límite",
+        "Qué condiciona",
+        "Cómo mejorarlo"
+      ],
+      "rows": [
+        [
+          "Conveniencia",
+          "Generalización a toda Celendín",
+          "Ampliar instituciones y planificar el muestreo"
+        ],
+        [
+          "Sin registro individual de modalidad o sesión",
+          "Comparabilidad y posible dependencia",
+          "Registrar modalidad, fecha, sesión, institución e intervalo"
+        ],
+        [
+          "SUS global",
+          "Ubicación de dificultades por tarea",
+          "Observar finalización, errores, tiempo y ayuda"
+        ],
+        [
+          "Alertas simuladas",
+          "Precisión y efectos educativos",
+          "Evaluaciones predictivas y educativas con protocolos propios"
+        ]
+      ]
+    }
+  ],
+  "topics": {
+    "Q01": {
+      "lesson": {
+        "heading": "Lectura integrada de la discusión",
+        "body": "Los descriptivos muestran una valoración favorable en ambos grupos. La diferencia observada favorece a directores y la prueba deja incertidumbre. La discusión compara antecedentes según tarea, población e instrumento; la línea base corresponde al prototipo y al contexto estudiado.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-Q01",
+        "question": "¿Cuál es el aporte principal?",
+        "answer": "Una línea base de la usabilidad percibida de un prototipo con docentes y directores de Celendín, útil para orientar una evaluación posterior.",
+        "followup": "¿Qué afirmación sería excesiva?",
+        "reply": "Afirmar que la herramienta reduce la deserción, que predice casos reales con precisión o que ambos perfiles son equivalentes.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "C01",
+        "R04",
+        "Q02"
+      ]
+    },
+    "Q02": {
+      "lesson": {
+        "heading": "Cuándo aplicar cada recomendación",
+        "body": "Primero observar y mejorar los recorridos. Después repetir la medición en condiciones registradas. Para un piloto institucional, ampliar participantes y comprobar la viabilidad autorizada de interoperabilidad. Un análisis predictivo posterior requeriría su propio protocolo.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-Q02",
+        "question": "¿Qué cambiarías primero con tiempo limitado?",
+        "answer": "Observaría tareas críticas con una versión estable. Registrar finalización, tiempo, errores, ayuda y comprensión permite vincular una dificultad con la interfaz.",
+        "followup": "¿Cómo verificarías la interoperabilidad?",
+        "reply": "Con autorización, revisaría integridad, actualización y permisos por perfil en una prueba piloto.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "D02",
+        "D03",
+        "M03",
+        "J02"
+      ]
+    }
+  }
+}

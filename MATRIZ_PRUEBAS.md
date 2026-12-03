@@ -1,0 +1,26 @@
+# Matriz de pruebas · Thesis Mastery 1.0.0
+
+Las pruebas de navegador se ejecutaron sobre un servidor HTTP en localhost con perfiles temporales. Los anchos corresponden a ventanas emuladas. Los estados pendientes incluyen un procedimiento de comprobación.
+
+| ID | Módulo | Funcionalidad | Caso de prueba | Resultado esperado | Resultado obtenido | Estado | Observaciones |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| A01 | Datos | Inventario y relaciones | Comparar archivo maestro y resolver referencias de examen, banco, guion y glosario | Inventario idéntico y enlaces válidos | Igualdad byte a byte; 30 preguntas, 9 tipos, 70 términos y 13 láminas | Aprobado | Comprobación automática |
+| A02 | Estadística | Cálculos | SUS 0 y 100, entradas incompletas, proporción, t, p, IC, d, alfa y Levene | Resultados esperados y validación de entradas | Coincidieron los casos de prueba | Aprobado | El contraste con medias redondeadas admite tolerancia |
+| F01 | Académico | Navegación | Abrir módulos, ficha y niveles, fuentes y mapa en la regresión | Rutas y contenido disponibles | Carga y navegación verificadas | Aprobado | Edge |
+| F02 | Entrenamiento | Repaso y jurado | Revelar, calificar, programar revisión y guardar sesión con temporizador | Próxima revisión e historial coherentes | Flujos completados | Aprobado | Edge |
+| F03 | Entrenamiento | Examen | Seleccionar tipo, responder, calificar, consultar retroalimentación y reintentar | Calificación, detalle y reintento | Flujos completados | Aprobado | Edge |
+| F04 | Entrenamiento | Cantidad y cancelación | Pedir 60 ítems, cancelar y recargar otro intento en curso | Aviso por cantidad y ningún intento parcial en el historial | 30 de 60, retorno al formulario e historial intacto | Corregido y verificado | Edge |
+| F05 | Consulta | Banco, glosario, repaso, guion y laboratorio | Navegar y usar herramientas de estudio | Funciones accesibles y actividad registrada cuando corresponde | Regresión completada | Aprobado | Edge |
+| F06 | Consulta | Búsqueda | Disparar búsqueda sin resultados y salir con Escape | Mensaje explícito y cierre del cuadro | Mensaje mostrado y cuadro cerrado | Corregido y verificado | Edge |
+| P01 | Progreso | Exportación e importación v2 | Exportar, reiniciar e importar | Se recuperan los datos del respaldo | Regresión completada | Aprobado | Edge |
+| P02 | Progreso | Recuperación e importación v1 | Importar JSON incorrecto, cancelar reinicio, reiniciar, restaurar, importar v1 y restaurar | Invalidación sin pérdida; copia previa recuperable | Se preservó la nota original; copia validada y restaurada | Corregido y verificado | Edge |
+| P03 | Progreso | Persistencia | Cerrar navegador, reabrir mismo perfil y actualizar el worker | Los registros guardados permanecen | La nota y el estado de entrenamiento conservaron su contenido | Aprobado | Edge |
+| R01 | Interfaz | Responsive | Inicio, ficha, examen, laboratorio y configuración a 360, 390, 768, 1024, 1366 y 1920 px | Sin desbordamiento horizontal de página | Cinco pantallas sin desbordamiento en las seis resoluciones | Aprobado | Edge |
+| R02 | Interfaz | Temas y teclado | Tema persistente al importar, buscar y cerrar con Escape | Tema aplicado y control por teclado funcional | Verificado en navegador | Aprobado | Edge |
+| W01 | PWA | Manifiesto | Consultar errores críticos y elegibilidad del navegador | Manifiesto válido y elegibilidad confirmada | Sin errores de instalación en perfil normal en Chrome y Edge | Aprobado | Diagnóstico del navegador, en localhost |
+| W02 | PWA | Offline y subdirectorio | Recargar 21 rutas en Edge y una ficha en Chrome después de preparar caché | Interfaz y datos disponibles | Rutas de Edge y ficha de Chrome accesibles | Aprobado | Servido bajo /tesis/ |
+| W03 | PWA | Ciclo de actualización | Simular versión con un recurso faltante y luego entregar todos los recursos | Mantener anterior ante fallo y esperar confirmación antes de activar la nueva | Se mantuvo la caché anterior ante el fallo; se activó la nueva al confirmar | Aprobado | Edge; versión de prueba solo en memoria del servidor |
+| W04 | PWA | Instalación real e indicador | Instalar desde la interfaz del sistema y arrancar desde el icono | Aplicación se abre y permite estudiar offline | Pendiente de comprobación en Windows, Android, iPhone y iPad | Pendiente de prueba | Seguir pasos de instalación del README y repetir en modo avión y observar el aviso de red |
+| C01 | Compatibilidad | Safari y Firefox | Abrir el sitio, validar lectura, filtros, almacenamiento y caché | Funciones web disponibles en versiones compatibles | Pendiente de ejecutar en sus motores | Pendiente de prueba | Aplicar los pasos de LIMITACIONES.md; la opción de instalación depende del navegador |
+| C02 | Accesibilidad | Lector de pantalla | Recorrer menú, diccionario, examen y mensajes con NVDA o VoiceOver | Nombres, foco y anuncios comprensibles | Auditoría integral pendiente | Pendiente de prueba | La prueba de teclado cubre búsqueda y Escape |
+| D01 | Despliegue | Hosting público | Publicar y comprobar dominios HTTPS | Aplicación servida con rutas relativas | Publicación fuera del alcance autorizado | No aplicable | Se probó un subdirectorio local |

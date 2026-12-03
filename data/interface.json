@@ -1,0 +1,116 @@
+{
+  "modules": [
+    {
+      "id": 1,
+      "color": "#2563EB",
+      "short": "Fundamentos",
+      "description": "Contexto, necesidad y alcance del estudio.",
+      "icon": "compass"
+    },
+    {
+      "id": 2,
+      "color": "#7C3AED",
+      "short": "Coherencia científica",
+      "description": "Pregunta, objetivos, hipótesis y variables.",
+      "icon": "nodes"
+    },
+    {
+      "id": 3,
+      "color": "#0891B2",
+      "short": "Fundamentos teóricos",
+      "description": "Autores, antecedentes y conceptos centrales.",
+      "icon": "book"
+    },
+    {
+      "id": 4,
+      "color": "#EA580C",
+      "short": "Metodología",
+      "description": "Diseño, participantes, instrumento y ética.",
+      "icon": "clipboard"
+    },
+    {
+      "id": 5,
+      "color": "#0D9488",
+      "short": "Desarrollo tecnológico",
+      "description": "Prototipo, recorridos y alcance de la simulación.",
+      "icon": "layers"
+    },
+    {
+      "id": 6,
+      "color": "#16A34A",
+      "short": "Resultados y estadística",
+      "description": "Puntajes SUS, comparación e interpretación.",
+      "icon": "chart"
+    },
+    {
+      "id": 7,
+      "color": "#64748B",
+      "short": "Discusión y conclusiones",
+      "description": "Aportes, límites y siguientes pasos.",
+      "icon": "message"
+    },
+    {
+      "id": 8,
+      "color": "#DC2626",
+      "short": "Defensa ante el jurado",
+      "description": "Argumentos, evidencia y puntos críticos.",
+      "icon": "shield"
+    }
+  ],
+  "pending": [
+    {
+      "id": "tarjetas",
+      "title": "Tarjetas de estudio",
+      "icon": "cards",
+      "description": "Recuperación activa y repetición espaciada."
+    },
+    {
+      "id": "simulador",
+      "title": "Simulador del jurado",
+      "icon": "message",
+      "description": "Práctica de respuestas y repreguntas."
+    },
+    {
+      "id": "examen",
+      "title": "Modo examen",
+      "icon": "clipboard",
+      "description": "Preguntas, puntuación y revisión."
+    },
+    {
+      "id": "laboratorio",
+      "title": "Laboratorio estadístico",
+      "icon": "chart",
+      "description": "Calculadoras y ejercicios del estudio."
+    },
+    {
+      "id": "banco",
+      "title": "Banco de datos",
+      "icon": "chart",
+      "description": "Consulta consolidada de cifras y fórmulas."
+    },
+    {
+      "id": "glosario",
+      "title": "Glosario",
+      "icon": "book",
+      "description": "Consulta de términos por módulo."
+    },
+    {
+      "id": "repaso",
+      "title": "Repaso rápido",
+      "icon": "compass",
+      "description": "Selección de conceptos y datos prioritarios."
+    },
+    {
+      "id": "guion",
+      "title": "Guion de sustentación",
+      "icon": "book",
+      "description": "Integración del guion con los temas de estudio."
+    },
+    {
+      "id": "favoritos",
+      "title": "Favoritos y notas",
+      "icon": "bookmark",
+      "description": "Fichas, datos y notas personales."
+    }
+  ]
+}

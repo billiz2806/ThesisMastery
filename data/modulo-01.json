@@ -1,0 +1,211 @@
+{
+  "id": 1,
+  "name": "Fundamentos",
+  "concepts": [
+    "Unidad de análisis",
+    "Seguimiento escolar",
+    "Deserción interanual",
+    "Brecha de conocimiento",
+    "Justificación",
+    "Delimitación"
+  ],
+  "essentials": [
+    [
+      "Mundo (2024)",
+      "273 millones fuera de la escuela",
+      "Introducción [2]"
+    ],
+    [
+      "Celendín primaria",
+      "98/10 322; 0,95 %",
+      "Introducción [10]"
+    ],
+    [
+      "Celendín secundaria",
+      "351/8 319; 4,22 %",
+      "Introducción [10]"
+    ]
+  ],
+  "panels": [
+    {
+      "kind": "flow",
+      "title": "Del problema educativo a la pregunta de investigación",
+      "source": "Informe, introducción [1]–[10] y Anexo 7, Definir",
+      "items": [
+        [
+          "Factores relacionados",
+          "Considerar el contexto económico, familiar y educativo sin atribuir causalidad a casos individuales.",
+          "F02"
+        ],
+        [
+          "Problema de seguimiento",
+          "Información dispersa y dificultad de reconstruir antecedentes y acciones.",
+          "D02"
+        ],
+        [
+          "Consecuencia de diseño",
+          "Una señal pierde utilidad si resulta difícil comprenderla, asignarla o darle continuidad.",
+          "F04"
+        ],
+        [
+          "Brecha evaluada",
+          "Determinar cómo valoran la usabilidad docentes y directores después de interactuar con el prototipo.",
+          "C01"
+        ]
+      ]
+    },
+    {
+      "kind": "matrix",
+      "title": "Cómo defender el título",
+      "source": "Informe, carátula, introducción y resumen",
+      "columns": [
+        "Expresión",
+        "Qué representa",
+        "Límite"
+      ],
+      "rows": [
+        [
+          "Usabilidad percibida",
+          "Valoración tras interactuar con el prototipo",
+          "El SUS global no aporta tiempos, errores ni eficacia por tarea"
+        ],
+        [
+          "Aplicación web",
+          "Medio para mostrar el recorrido académico y preventivo",
+          "Prototipo web, no operación institucional validada"
+        ],
+        [
+          "Con técnicas de ML",
+          "Orientación del diseño hacia señales de riesgo",
+          "Alertas simuladas; no se entrenó ni evaluó un predictor"
+        ],
+        [
+          "Apoyo a la prevención",
+          "Finalidad práctica del seguimiento",
+          "No se estimó reducción de abandono"
+        ],
+        [
+          "Celendín 2026",
+          "Ámbito espacial y temporal de la evaluación",
+          "Las tasas de contexto corresponden a 2023–2024"
+        ]
+      ]
+    },
+    {
+      "kind": "matrix",
+      "title": "Tres escalas de contexto",
+      "source": "Informe, introducción [2]–[10]; guion, lámina 2",
+      "columns": [
+        "Ámbito",
+        "Hallazgo",
+        "Uso correcto"
+      ],
+      "rows": [
+        [
+          "Internacional",
+          "UNESCO: 273 millones fuera de la escuela en 2024",
+          "Conteo mundial, no tasa interanual"
+        ],
+        [
+          "América Latina",
+          "25–35 % en ocho países, alrededor de 2000 según la fuente original",
+          "El informe y el PPT consignan 2020; revisar antes de citar"
+        ],
+        [
+          "Perú",
+          "Alerta Escuela estima riesgo; SIAGIE gestiona registros educativos",
+          "Contexto institucional, no integración oficial del prototipo"
+        ],
+        [
+          "Celendín",
+          "0,95 % en primaria y 4,22 % en secundaria, 2023–2024",
+          "Cocientes de totales por nivel, no promedio simple de distritos"
+        ]
+      ]
+    }
+  ],
+  "topics": {
+    "F01": {
+      "lesson": {
+        "heading": "Objeto y unidad",
+        "body": "El objeto evaluado fue la interacción con el prototipo y el dato analizado fue el puntaje SUS de cada participante. El propósito educativo del producto define el contexto de uso.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-F01",
+        "question": "¿Por qué aparece aprendizaje automático en el título?",
+        "answer": "Porque forma parte del planteamiento tecnológico de alertas. La ejecución evaluada presentó alertas simuladas y el resultado de investigación fue usabilidad percibida.",
+        "followup": "¿Qué haría falta para acreditar un modelo predictivo?",
+        "reply": "Un modelo entrenado, una estrategia de validación y resultados predictivos propios.",
+        "category": "Interpretación",
+        "level": "Intermedia"
+      },
+      "related": [
+        "D03",
+        "C01",
+        "Q01"
+      ]
+    },
+    "F02": {
+      "lesson": {
+        "heading": "Cómo se calculan las tasas",
+        "body": "Primaria: 98 ÷ 10 322 × 100 = 0,9494… %. Secundaria: 351 ÷ 8 319 × 100 = 4,2192… %. Se redondean a dos decimales. El dato mundial mide otra población y no se compara directamente con estas tasas.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-F02",
+        "question": "¿Puedes afirmar que el prototipo redujo la deserción?",
+        "answer": "El resultado disponible es una evaluación de percepción de uso. Una reducción del abandono exigiría medir permanencia y diseñar una evaluación de resultados educativos.",
+        "followup": "¿Por qué usar las cifras de Celendín?",
+        "reply": "Ubican el problema en el territorio al que se dirige el prototipo.",
+        "category": "Interpretación",
+        "level": "Intermedia"
+      },
+      "related": [
+        "F03",
+        "D02"
+      ]
+    },
+    "F03": {
+      "lesson": {
+        "heading": "Rastreo del dato",
+        "body": "El año de publicación de una revisión no es el año en que se midió el indicador. El guion evita extrapolar el antecedente y prioriza los datos locales corroborados.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-F03",
+        "question": "¿Qué dirías si el jurado marca el año 2020?",
+        "answer": "Reconocería que el periodo consignado requiere corrección. En la fuente original, el rango corresponde a alrededor de 2000 y a ocho países.",
+        "followup": "¿Es el promedio de América Latina?",
+        "reply": "Corresponde al grupo de países mencionado por la fuente.",
+        "category": "Interpretación",
+        "level": "Intermedia"
+      },
+      "related": [
+        "F02",
+        "J01"
+      ]
+    },
+    "F04": {
+      "lesson": {
+        "heading": "Cuatro razones de relevancia",
+        "body": "Teórica: conecta contexto de uso y usabilidad. Práctica: ofrece evidencia para mejorar el prototipo. Metodológica: operacionaliza percepción con el SUS. Social: atiende una necesidad de seguimiento escolar. El vínculo con ODS 9.5 es indirecto.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-F04",
+        "question": "¿Cuál es el aporte social comprobado?",
+        "answer": "El estudio produjo una base de evidencia sobre cómo se percibió el prototipo. Una mejora en permanencia escolar sería un efecto futuro por evaluar.",
+        "followup": "¿Hay justificación económica medida?",
+        "reply": "No se documentó análisis de costos o beneficios económicos.",
+        "category": "Interpretación",
+        "level": "Intermedia"
+      },
+      "related": [
+        "T01",
+        "M01",
+        "Q01"
+      ]
+    }
+  }
+}

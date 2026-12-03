@@ -1,0 +1,425 @@
+{
+  "fase": 1,
+  "estado": "Para revisión y validación",
+  "fuentes": [
+    "MISTI_PROIN_SALAZAR.BILLY_VELASQUEZ.RUSBEL.docx",
+    "Sustentacion_PREVI-EDU_Salazar_Velasquez_v3.pptx",
+    "Guion_sustentacion_Salazar_Velasquez_15_min.docx"
+  ],
+  "titulo": "Usabilidad de una aplicación web con técnicas Machine Learning como apoyo a la prevención de deserción escolar en Celendín 2026",
+  "mapa": [
+    "Problema de seguimiento escolar",
+    "Necesidades de docentes y directores",
+    "Prototipo y alertas simuladas",
+    "Usabilidad percibida",
+    "SUS global",
+    "Resultados descriptivos por perfil",
+    "Comparación bilateral",
+    "Línea base y pruebas futuras"
+  ],
+  "modulos": [
+    {
+      "id": 1,
+      "nombre": "Fundamentos de la investigación"
+    },
+    {
+      "id": 2,
+      "nombre": "Coherencia científica"
+    },
+    {
+      "id": 3,
+      "nombre": "Fundamentos teóricos"
+    },
+    {
+      "id": 4,
+      "nombre": "Metodología de investigación"
+    },
+    {
+      "id": 5,
+      "nombre": "Desarrollo tecnológico"
+    },
+    {
+      "id": 6,
+      "nombre": "Resultados y estadística"
+    },
+    {
+      "id": 7,
+      "nombre": "Discusión y conclusiones"
+    },
+    {
+      "id": 8,
+      "nombre": "Defensa ante el jurado"
+    }
+  ],
+  "nodos": [
+    {
+      "id": "F01",
+      "modulo": 1,
+      "titulo": "Identidad y alcance",
+      "categoria": "Documentado",
+      "fuente": "Informe, carátula, resumen e introducción; PPT 1–4",
+      "contenido": "Investigación aplicada de usabilidad percibida de un prototipo para el seguimiento de la deserción en Celendín, 2026."
+    },
+    {
+      "id": "F02",
+      "modulo": 1,
+      "titulo": "Deserción mundial y local",
+      "categoria": "Documentado",
+      "fuente": "Informe, Introducción [2], [10]; PPT 2",
+      "contenido": "273 millones fuera de la escuela en el mundo en 2024; Celendín 2023–2024: primaria 98/10322 (0,95 %) y secundaria 351/8319 (4,22 %)."
+    },
+    {
+      "id": "F03",
+      "modulo": 1,
+      "titulo": "Año del antecedente regional",
+      "categoria": "Pendiente de verificar",
+      "fuente": "Informe, Introducción [3]; PPT 2; guion, precisiones; fuente original de Espíndola y León, 2002",
+      "contenido": "La presentación y el informe consignan 2020; el antecedente original sitúa 25–35 % alrededor de 2000 en ocho países. Excluir 2020 de tarjetas de respuesta correcta."
+    },
+    {
+      "id": "F04",
+      "modulo": 1,
+      "titulo": "Justificaciones y ODS",
+      "categoria": "Documentado",
+      "fuente": "Informe, Introducción",
+      "contenido": "Justificaciones teórica, práctica, metodológica y social; conexión indirecta con ODS 9, meta 9.5. Una justificación económica independiente requiere respaldo específico."
+    },
+    {
+      "id": "C01",
+      "modulo": 2,
+      "titulo": "Pregunta y objetivo general",
+      "categoria": "Documentado",
+      "fuente": "Informe, Introducción y Anexo 5; PPT 3",
+      "contenido": "¿Cuáles son las diferencias en la usabilidad percibida por docentes y directores respecto a una aplicación web con técnicas de ML como apoyo a la prevención de la deserción escolar en Celendín durante el 2026? Determinar las diferencias en la usabilidad percibida por docentes y directores respecto a una aplicación web con técnicas de ML como apoyo a la prevención de la deserción escolar en Celendín, 2026."
+    },
+    {
+      "id": "C02",
+      "modulo": 2,
+      "titulo": "Hipótesis bilateral",
+      "categoria": "Documentado",
+      "fuente": "Informe, Introducción y Anexo 5; cap. III, Tabla XI",
+      "contenido": "H₀: La media del puntaje SUS de los docentes es igual a la de los directores (μ docentes = μ directores) respecto al prototipo de aplicación web orientado al apoyo a la prevención de la deserción escolar en Celendín, 2026. H₁: La media del puntaje SUS de los docentes difiere de la de los directores (μ docentes ≠ μ directores) respecto al prototipo de aplicación web orientado al apoyo a la prevención de la deserción escolar en Celendín, 2026."
+    },
+    {
+      "id": "C03",
+      "modulo": 2,
+      "titulo": "Operacionalización",
+      "categoria": "Documentado",
+      "fuente": "Informe, Anexos 1, 2 y 5; Metodología",
+      "contenido": "Variable de estudio: usabilidad percibida; indicador: puntaje SUS global 0–100; perfil docente/director nominal de agrupación. Sin resultados independientes por dimensiones."
+    },
+    {
+      "id": "T01",
+      "modulo": 3,
+      "titulo": "ISO 9241-11, experiencia y SUS",
+      "categoria": "Documentado",
+      "fuente": "Informe, Introducción [14], [15], [29], [30]",
+      "contenido": "Efectividad, eficiencia y satisfacción en un contexto de uso. El SUS aporta percepción global; UX es más amplia y los componentes objetivos no se midieron."
+    },
+    {
+      "id": "T02",
+      "modulo": 3,
+      "titulo": "TAM y ML",
+      "categoria": "Documentado",
+      "fuente": "Informe, Introducción [11], [28], [31]–[34]; Discusión",
+      "contenido": "TAM contextualiza adopción; sus constructos no se midieron. ML forma parte del planteamiento tecnológico; la evaluación usó alertas simuladas."
+    },
+    {
+      "id": "T03",
+      "modulo": 3,
+      "titulo": "Antecedentes comparables y sus límites",
+      "categoria": "Interpretación",
+      "fuente": "Informe, Introducción y Discusión [18], [21], [22], [24], [26]",
+      "contenido": "Bhattacharya 76,86; Escobar 82; grupos, tareas y escenarios son distintos. EduPredict se usará como contraste de evaluación predictiva, no como resultado de PREVI-EDU."
+    },
+    {
+      "id": "M01",
+      "modulo": 4,
+      "titulo": "Diseño y decisiones",
+      "categoria": "Documentado",
+      "fuente": "Informe, Metodología y Anexo 5; PPT 5",
+      "contenido": "Aplicada, cuantitativa, no experimental, transversal y descriptivo-comparativa. Unidad: cada participante; selección por conveniencia, disponibilidad y participación voluntaria."
+    },
+    {
+      "id": "M02",
+      "modulo": 4,
+      "titulo": "Población, muestra y criterios",
+      "categoria": "Documentado",
+      "fuente": "Informe, Metodología y Tablas I–III; PPT 5",
+      "contenido": "Población: docentes y directores de instituciones educativas de la provincia. Muestra: 30 docentes y 30 directores o encargados. Criterios: trabajar en el ámbito, interactuar, consentir y completar instrumento."
+    },
+    {
+      "id": "M03",
+      "modulo": 4,
+      "titulo": "Aplicación presencial, remota y ética",
+      "categoria": "Documentado",
+      "fuente": "Informe, Metodología y Anexos 3–4; PPT 6",
+      "contenido": "Convocatoria y consentimiento WhatsApp; presencial ~45 min y SUS al finalizar; Zoom 3 sesiones de 30–40 min y entrega posterior. Acceso limitado a investigadores; sin oficio de autorización de UGEL."
+    },
+    {
+      "id": "M04",
+      "modulo": 4,
+      "titulo": "Instrumento y consistencia interna",
+      "categoria": "Documentado",
+      "fuente": "Informe, Metodología [15], [41], Anexos 2 y 8; PPT 7",
+      "contenido": "SUS de Brooke, referencia española CITIC-UCR; 10 ítems alternados, cinco opciones, ítem 6 ajustado. Alfa global 0,83843; redondeado 0,838. No hay alfa por grupo ni revalidación atendible sin nueva evidencia."
+    },
+    {
+      "id": "D01",
+      "modulo": 5,
+      "titulo": "Design Thinking y separación de muestras",
+      "categoria": "Documentado",
+      "fuente": "Informe, Anexo 7, Empatizar y Pruebas",
+      "contenido": "Empatizar, definir, idear, prototipar y evaluar. Seis entrevistas, tres por perfil, distintas analíticamente de los 60 cuestionarios; no está documentado si hubo coincidencias entre personas."
+    },
+    {
+      "id": "D02",
+      "modulo": 5,
+      "titulo": "Necesidades y recorridos",
+      "categoria": "Documentado",
+      "fuente": "Informe, Anexo 7, Cuadros 2–5 y tareas T01–T06; PPT 4",
+      "contenido": "N01 oportunidad, N02 datos conjuntos, N03 comprensión, N04 continuidad, N05 ámbito, N06 sencillez y acceso móvil. Tareas de acceso, asistencia, notas, revisión de riesgo, seguimiento y reportes como tareas de referencia."
+    },
+    {
+      "id": "D03",
+      "modulo": 5,
+      "titulo": "Arquitectura y alcance",
+      "categoria": "Documentado",
+      "fuente": "Informe, Anexo 7, Arquitectura, Prototipar y Evaluación",
+      "contenido": "Prototipo HTML/CSS/JavaScript. El monolito modular por capas, API, persistencia y servicios se describen como diseño futuro; el modelo relacional y entregables no identifican la versión exacta evaluada. Alertas simuladas; sin integración oficial con SIAGIE."
+    },
+    {
+      "id": "R01",
+      "modulo": 6,
+      "titulo": "Descriptivos docentes",
+      "categoria": "Documentado",
+      "fuente": "Informe, Tablas IV–V y Anexo 7, Cuadro 6; PPT 8",
+      "contenido": "n=30; media 78,67 (78,7); mediana 78,75 (78,8); DE 8,11; 65–97,5; 10 excelentes, 17 buenos y 3 marginales; 90 % bueno o excelente."
+    },
+    {
+      "id": "R02",
+      "modulo": 6,
+      "titulo": "Descriptivos directores",
+      "categoria": "Documentado",
+      "fuente": "Informe, Tablas VI–VII y Anexo 7, Cuadro 6; PPT 9",
+      "contenido": "n=30; media 82,58 (82,6); mediana 83,75 (83,8); DE 7,89; 67,5–97,5; 16 excelentes, 13 buenos y 1 marginal; 96,7 % bueno o excelente."
+    },
+    {
+      "id": "R03",
+      "modulo": 6,
+      "titulo": "Cálculo de SUS y puntos de corte",
+      "categoria": "Documentado",
+      "fuente": "Informe, Metodología, Anexos 2 y 8",
+      "contenido": "(suma de impares x−1 y pares 5−x)×2,5. Excelente >80,2; bueno 68–80,2; marginal 51–67,9; no aceptable <51. Distinguir umbrales de clasificación del referente de 68 puntos."
+    },
+    {
+      "id": "R04",
+      "modulo": 6,
+      "titulo": "Supuestos y prueba t",
+      "categoria": "Documentado",
+      "fuente": "Informe, Tablas VIII–XI y Anexo 7; PPT 10",
+      "contenido": "W=0,964 en ambos; p=0,384 docentes y 0,395 directores; Levene F(1,58)=0,00559, p=0,941. t(58)=1,89533, p=0,06304; +3,92 puntos directores−docentes; IC95 % [−0,220, 8,05]; d=0,489; α=0,05."
+    },
+    {
+      "id": "R05",
+      "modulo": 6,
+      "titulo": "Fundamentos para ejercicios",
+      "categoria": "Fundamento complementario",
+      "fuente": "Informe, Tablas IV–XI y metodología [15]; separar escenarios hipotéticos",
+      "contenido": "Media, mediana, DE, proporciones, varianza agrupada, error estándar, t, IC y d. Mostrar valores reales como ejemplo y registrar los casos simulados como ejercicios. No introducir nuevas pruebas como si se hubieran aplicado."
+    },
+    {
+      "id": "Q01",
+      "modulo": 7,
+      "titulo": "Cierre por objetivos",
+      "categoria": "Documentado",
+      "fuente": "Informe, Discusión y Conclusiones; PPT 8–12",
+      "contenido": "OE1 valoración favorable docente; OE2 favorable directiva; OE3 ventaja descriptiva; OE4 evidencia insuficiente. Aporte: línea base para nuevas pruebas de uso."
+    },
+    {
+      "id": "Q02",
+      "modulo": 7,
+      "titulo": "Recomendaciones",
+      "categoria": "Documentado",
+      "fuente": "Informe, Recomendaciones y Anexo 7, Protocolo futuro; PPT 12",
+      "contenido": "Observar tareas, medir finalización, tiempo, errores y ayuda; repetir SUS; ampliar instituciones, justificar muestra por precisión, registrar versión y contexto; evaluar interoperabilidad autorizada."
+    },
+    {
+      "id": "J01",
+      "modulo": 8,
+      "titulo": "Preguntas críticas y repreguntas",
+      "categoria": "Interpretación",
+      "fuente": "Informe, Metodología, Discusión, Conclusiones, Anexos 7–8; guion, preguntas del jurado",
+      "contenido": "Separar percepción de desempeño y predicción; cuestionar independencia, muestra, comparabilidad de modalidades, alfa, validez y equivalencia. Responder con evidencia y reconocer los límites."
+    },
+    {
+      "id": "J02",
+      "modulo": 8,
+      "titulo": "Registros faltantes",
+      "categoria": "Pendiente de verificar",
+      "fuente": "Informe, Metodología, Discusión y Anexos 7–8",
+      "contenido": "Versión exacta por persona, modalidad, institución, sesión, fecha de respuesta y cantidad de encargados sin identificar. No se midieron tiempos, errores, éxito ni reducción del abandono."
+    }
+  ],
+  "objetivos": [
+    {
+      "id": "OE1",
+      "texto": "a) Evaluar la percepción de la usabilidad de la aplicación web con técnicas de ML como apoyo a la prevención de la deserción escolar en los docentes de instituciones educativas de Celendín 2026.",
+      "tabla": "IV–V",
+      "lamina": 8
+    },
+    {
+      "id": "OE2",
+      "texto": "b) Evaluar la percepción de la usabilidad de la aplicación web con técnicas de ML como apoyo a la prevención de la deserción escolar en los directores de instituciones educativas de Celendín 2026",
+      "tabla": "VI–VII",
+      "lamina": 9
+    },
+    {
+      "id": "OE3",
+      "texto": "c) Comparar los puntajes globales de usabilidad de la aplicación web con técnicas de ML obtenidos entre docentes y directores de instituciones educativas de Celendín 2026.",
+      "tabla": "VIII y Figura I",
+      "lamina": 10
+    },
+    {
+      "id": "OE4",
+      "texto": "d) Determinar si existen diferencias estadísticamente significativas en la percepción de la usabilidad de la aplicación web con técnicas de ML entre docentes y directores de instituciones educativas de Celendín 2026.",
+      "tabla": "IX–XI",
+      "lamina": 10
+    }
+  ],
+  "instrumento": {
+    "fuente": "Informe, Anexo 2",
+    "items": [
+      {
+        "numero": 1,
+        "texto": "Considero que utilizaría frecuentemente esta aplicación web."
+      },
+      {
+        "numero": 2,
+        "texto": "La aplicación web me pareció innecesariamente compleja."
+      },
+      {
+        "numero": 3,
+        "texto": "Considero que la aplicación web fue fácil de usar."
+      },
+      {
+        "numero": 4,
+        "texto": "Considero que necesitaría apoyo técnico para utilizar esta aplicación web."
+      },
+      {
+        "numero": 5,
+        "texto": "Las funciones de la aplicación web estuvieron bien integradas."
+      },
+      {
+        "numero": 6,
+        "texto": "Encontré inconsistencias durante el uso de la aplicación web."
+      },
+      {
+        "numero": 7,
+        "texto": "Considero que la mayoría de personas aprenderían rápidamente a usar esta aplicación web."
+      },
+      {
+        "numero": 8,
+        "texto": "La aplicación web me pareció difícil de usar."
+      },
+      {
+        "numero": 9,
+        "texto": "Me sentí seguro al interactuar con la aplicación web."
+      },
+      {
+        "numero": 10,
+        "texto": "Necesité aprender varias cosas antes de utilizar correctamente la aplicación web."
+      }
+    ]
+  },
+  "anexos": [
+    "Operacionalización",
+    "Instrumento",
+    "Consentimiento",
+    "Otras evidencias",
+    "Matriz de consistencia",
+    "Reporte de similitud",
+    "Metodología del producto de software",
+    "Base anonimizada y salidas de jamovi"
+  ],
+  "referenciasInforme": [
+    "[1]J. Gubbels, C. E. van der Put, y M. Assink, «Risk factors for school absenteeism and dropout: A meta-analytic review», J Youth Adolesc, vol. 48, n.o 9, pp. 1637-1667, 2019, doi: 10.1007/s10964-019-01072-5.",
+    "[2]United Nations Educational, Scientific and Cultural Organization, «Out-of-school rate | UNESCO». Accedido: 26 de abril de 2026. [En línea]. Disponible en: https://www.unesco.org/en/education/view/outofschool",
+    "[3]L. G. B. Chuquitaype y A. G. Beltrán, «Factores predominantes de la deserción escolar en estudiantes de educación básica regular en Latinoamérica», Horiz. Rev. Investig. En Cienc. Educ., vol. 8, n.o 33, pp. 893-907, abr. 2024, doi: 10.33996/revistahorizontes.v8i33.771.",
+    "[4]M. Román, «Factores asociados al abandono y la deserción escolar en América Latina: una mirada en conjunto», REICE Rev. Iberoam. Sobre Calid. Efic. Cambio En Educ., vol. 11, n.o 2, pp. 33-59, 2013, Accedido: 25 de mayo de 2026. [En línea]. Disponible en: https://revistas.uam.es/reice/article/view/2896",
+    "[5]K. Schildkamp, «Data-based decision-making for school improvement: Research insights and gaps», Educ Res, vol. 61, n.o 3, pp. 257-273, 2019, doi: 10.1080/00131881.2019.1625716.",
+    "[6]Perú Ministerio de Educación, Alerta Escuela : metodología para el cálculo del riesgo de deserción interanual en el Perú con Machine Learning. Ministerio de Educación, 2024. Accedido: 26 de abril de 2026. [En línea]. Disponible en: https://repositorio.minedu.gob.pe/handle/20.500.12799/10990",
+    "[7]Ministerio de Educación del Perú, «SIAGIE», SIAGIE. Accedido: 26 de abril de 2026. [En línea]. Disponible en: https://siagie.minedu.gob.pe/baselegal/",
+    "[8]Ministerio de Educación del Perú, «Alerta Escuela: Orientaciones para promover la continuidad educativa», Ministerio de Educación, Lima, 2021. [En línea]. Disponible en: http://directivos.minedu.gob.pe/wp-content/uploads/2021/04/Orientaciones-1-Orientaciones-para-promover-la-continuidad-educativa.pdf",
+    "[9]D. Bañeres, M. E. Rodríguez, A. E. Guerrero-Roldán, y A. Karadeniz, «An early warning system to detect at-risk students in online higher education», Appl Sci, vol. 10, n.o 13, p. 4427, 2020, doi: 10.3390/app10134427.",
+    "[10]Ministerio de Educación del Perú, «Tasa y número de desertores en Educación Primaria y Secundaria 2023/2024». Plataforma Nacional de Datos Abiertos, 2025. Accedido: 6 de noviembre de 2026. [En línea]. Disponible en: https://www.datosabiertos.gob.pe/dataset/tasa-y-n%C3%BAmero-de-desertores-en-educaci%C3%B3n-primaria-y-secundaria-20232024",
+    "[11]D. Andrade-Girón et al., «Predicting Student Dropout based on Machine Learning and Deep Learning: A Systematic Review», EAI Endorsed Trans. Scalable Inf. Syst., vol. 10, n.o 5, jul. 2023, doi: 10.4108/eetsis.3586.",
+    "[12]B. Duro, A. Gomes, F. B. Correia, A. R. Borges, y J. Bernardino, «Machine Learning and Deep Learning for Dropout Prediction in Higher Education: A Review», Computers, vol. 15, n.o 3, p. 164, mar. 2026, doi: 10.3390/computers15030164.",
+    "[13]E. M. Cerón y D. C. Burbano, «Intelligent learning systems in primary and secondary education: a systematic review (2014–2024)», Front. Educ., vol. 11, feb. 2026, doi: 10.3389/feduc.2026.1720377.",
+    "[14]International Organization for Standardization, «ISO 9241-11:2018», ISO. Accedido: 10 de mayo de 2026. [En línea]. Disponible en: https://www.iso.org/standard/63500.html",
+    "[15]J. Brooke, «SUS: A “quick and dirty” usability scale», en Usability Evaluation in Industry, P. W. Jordan, B. Thomas, B. A. Weerdmeester, y I. L. McClelland, Eds., London: Taylor & Francis, 1996, pp. 189-194.",
+    "[16]A. Bangor, P. T. Kortum, y J. T. Miller, «An empirical evaluation of the System Usability Scale», Int J Hum-Comput Interact, vol. 24, n.o 6, pp. 574-594, 2008, doi: 10.1080/10447310802205776.",
+    "[17]C. A. Yanquén y J. E. Otálora, «Evaluación de usabilidad en aplicaciones educativas móviles», Rev. Vínculos, vol. 12, n.o 2, pp. 119-126, dic. 2015, doi: 10.14483/2322939X.11003.",
+    "[18]J. L. Escobar, R. E. Baena, y D. D. Yepes, «Modelo de desarrollo basado en métricas de usabilidad para la construcción de aplicaciones móviles educativas», Ingeniare Rev. Chil. Ing., vol. 31, pp. 0-0, 2023, doi: 10.4067/s0718-33052023000100201.",
+    "[19]K. Orfanou, N. Tselios, y C. Katsanos, «Perceived usability evaluation of learning management systems: Empirical evaluation of the System Usability Scale», Int. Rev. Res. Open Distrib. Learn., vol. 16, n.o 2, abr. 2015, doi: 10.19173/irrodl.v16i2.1955.",
+    "[20]D. Rodrigues, A. Plácido, R. Mateos-Campos, A. Figueiras, M. T. Herdeiro, y F. Roque, «Usability of APIMedOlder: A Web Application to Manage Potentially Inappropriate Medication in Older Adults», Acta Med. Port., vol. 37, n.o 9, pp. 609-616, sep. 2024, doi: 10.20344/amp.21537.",
+    "[21]A. Barboza, J. Huamani, J. Santisteban, N. Maculan, y D. Mauricio, «Prediction and Explainability of School Dropout in Peru Using Machine Learning and Explainable Artificial Intelligence», IEEE Access, vol. 14, pp. 43752-43771, 2026, doi: 10.1109/ACCESS.2026.3675564.",
+    "[22]S. Bhattacharya, U. Biswas, S. Damkondwar, y B. Yadav, «Real-time ICT-based interactive learning analytics to facilitate blended classrooms», Educ. Inf. Technol., vol. 29, n.o 10, pp. 11701-11731, jul. 2024, doi: 10.1007/s10639-023-12327-x.",
+    "[23]F. R. Lirola y A. Pérez, «La usabilidad percibida por los docentes de la Formación Profesional a distancia en las Islas Baleares: The usability perceived by the teachers of distance vocational training in Balearic islands», Pixel-Bit Rev. Medios Educ., vol. 59, pp. 183-200, sep. 2020, doi: 10.12795/pixelbit.76299.",
+    "[24]P. Vlachogianni, M. Xenos, y N. Tselios, «Perceived usability of learning management systems and university websites: A systematic review», presentado en IADIS International Conference Game and Entertainment Technologies 2020 (part of MCCSIS 2020), 2020, pp. 85-92. Accedido: 17 de octubre de 2026. [En línea]. Disponible en: https://www.iadisportal.org/digital-library/perceived-usability-of-learning-management-systems-and-university-websites-a-systematic-review",
+    "[25]M. Hyzy et al., «System Usability Scale Benchmarking for Digital Health Apps: Meta-analysis», JMIR MHealth UHealth, vol. 10, n.o 8, p. e37290, ago. 2022, doi: 10.2196/37290.",
+    "[26]J. Lorincz, K. Barišić, y V. Vlahović, «Usability Testing and the System Usability Scale Effectiveness Assessment on Different Sensing Devices of Prototype and Live Web System Counterpart», Sensors, vol. 26, n.o 2, p. 679, ene. 2026, doi: 10.3390/s26020679.",
+    "[27]P. Vlachogianni y N. Tselios, «Perceived Usability Evaluation of Educational Technology Using the Post-Study System Usability Questionnaire (PSSUQ): A Systematic Review», Sustainability, vol. 15, n.o 17, p. 12954, ene. 2023, doi: 10.3390/su151712954.",
+    "[28]A. Granić y N. Marangunić, «Technology acceptance model in educational context: A systematic literature review», Br J Educ Technol, vol. 50, n.o 5, pp. 2572-2593, 2019, doi: 10.1111/bjet.12864.",
+    "[29]J. Š. Novák, J. Masner, P. Benda, P. Šimek, y V. Merunka, «Eye tracking, usability, and user experience: A systematic review», Int J Hum-Comput Interact, vol. 40, n.o 17, pp. 4484-4500, 2024, doi: 10.1080/10447318.2023.2221600.",
+    "[30]J. R. Lewis, «The System Usability Scale: Past, present, and future», Int J Hum-Comput Interact, vol. 34, n.o 7, pp. 577-590, 2018, doi: 10.1080/10447318.2018.1455307.",
+    "[31]A. Granić, «Educational technology adoption: A systematic review», Educ Inf Technol, vol. 27, pp. 9725-9744, 2022, doi: 10.1007/s10639-022-10951-7.",
+    "[32]R. Scherer, F. Siddiq, y J. Tondeur, «The technology acceptance model (TAM): A meta-analytic structural equation modeling approach to explaining teachers’ adoption of digital technology in education», Comput Educ, vol. 128, pp. 13-35, 2019, doi: 10.1016/j.compedu.2018.09.009.",
+    "[33]I. H. Sarker, «Machine learning: Algorithms, real-world applications and research directions», SN Comput Sci, vol. 2, n.o 3, p. 160, 2021, doi: 10.1007/s42979-021-00592-x.",
+    "[34]M. Skittou, M. Merrouchi, y T. Gadi, «Development of an early warning system to support educational planning process by identifying at-risk students», IEEE Access, vol. 12, pp. 2260-2271, 2024, doi: 10.1109/ACCESS.2023.3348091.",
+    "[35]R. Hernández-Sampieri y C. P. Mendoza Torres, Metodología de la investigación: las rutas cuantitativa, cualitativa y mixta. Ciudad de México: McGraw-Hill Interamericana, 2018.",
+    "[36]OECD y Eurostat, Oslo Manual 2018: Guidelines for collecting, reporting and using data on innovation, 4.a ed. Paris: OECD Publishing, 2018. doi: 10.1787/9789264304604-en.",
+    "[37]M. Lobchuk, L. Hoplock, N. Harder, M. Friesen, y J. Rempel, «Usability testing of a web-based empathy training portal: Mixed methods study», JMIR Form Res, vol. 7, p. e41222, 2023, doi: 10.2196/41222.",
+    "[38]D. Lakens, «Sample size justification», Collabra Psychol, vol. 8, n.o 1, p. 33267, 2022, doi: 10.1525/collabra.33267.",
+    "[39]D. Powering, N. Humig, y E. Rothgang, «Acceptance and Usability of a Web Application for Patient Care Level Classification in German Clinical Nursing Care: A Pilot Study», Appl. Clin. Inform., vol. 16, n.o 5, pp. 1828-1836, oct. 2025, doi: 10.1055/a-2753-9439.",
+    "[40]D. A. Story y A. R. Tait, «Survey research», Anesthesiology, vol. 130, n.o 2, pp. 192-202, 2019, doi: 10.1097/ALN.0000000000002436.",
+    "[41]M. D. R. Sevilla-Gonzalez et al., «Spanish Version of the System Usability Scale for the Assessment of Electronic Tools: Development and Validation», JMIR Hum. Factors, vol. 7, n.o 4, p. e21161, dic. 2020, doi: 10.2196/21161.",
+    "[42]The jamovi project, jamovi. (2025). Accedido: 18 de mayo de 2026. [En línea]. Disponible en: https://www.jamovi.org",
+    "[43]Office for Human Research Protections (OHRP), «Read the Belmont Report». Accedido: 10 de mayo de 2026. [En línea]. Disponible en: https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html",
+    "[44]F. Faul, E. Erdfelder, A.-G. Lang, y A. Buchner, «G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences», Behav Res Methods, vol. 39, n.o 2, pp. 175-191, 2007, doi: 10.3758/BF03193146.",
+    "[45]M. T. Velarde Orozco y B. L. de Benito Crosetti, «Evaluating a Virtual Learning Environment for Secondary English in a Public School: Usability, Motivation, and Engagement», Educ. Sci., vol. 16, n.o 1, p. 169, ene. 2026, doi: 10.3390/educsci16010169.",
+    "[46]N. Ajzenman et al., «A behavioral intervention to increase preschool attendance in Uruguay», J. Dev. Econ., vol. 159, p. 102984, nov. 2022, doi: 10.1016/j.jdeveco.2022.102984."
+  ],
+  "incidencias": [
+    {
+      "tema": "Fecha regional",
+      "observacion": "2020 en informe/PPT; alrededor de 2000 en fuente original",
+      "tratamiento": "registrar ambas procedencias y evitar convertir 2020 en respuesta correcta"
+    },
+    {
+      "tema": "Referencias cruzadas del Anexo 1",
+      "observacion": "[20] y [21] en celdas conceptuales; el cuerpo usa [14] y [15] para ISO y Brooke",
+      "tratamiento": "mantener numeración original y señalar discrepancia"
+    },
+    {
+      "tema": "Alfa del estudio de referencia",
+      "observacion": "0,812 en PPT; 0,838 es el alfa propio respaldado por el informe",
+      "tratamiento": "mantener fuentes distintas y verificar cifra externa antes de evaluarla"
+    },
+    {
+      "tema": "Usabilidad excelente del grupo",
+      "observacion": "Etiqueta según corte de la media y distribución individual distinta",
+      "tratamiento": "separar valor grupal de proporción de individuos"
+    },
+    {
+      "tema": "Alcance tecnológico",
+      "observacion": "Título menciona ML; prueba del prototipo con alertas simuladas",
+      "tratamiento": "registrar diseño, implementación, simulación y evaluación individualmente"
+    }
+  ],
+  "pendientes": [
+    "Transcripción y comprobación independiente de las respuestas individuales del Anexo 8 antes de usarlas como base de cálculo.",
+    "Revisión de metadatos externos del alfa de referencia, si se incorporará a una ficha.",
+    "Diseño de interfaz y programación sujetos a aprobación."
+  ]
+}

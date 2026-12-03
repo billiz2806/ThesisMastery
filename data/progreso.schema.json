@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Progreso local",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "theme",
+    "collapsed",
+    "last",
+    "topics"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "theme": {
+      "enum": [
+        "light",
+        "dark"
+      ]
+    },
+    "collapsed": {
+      "type": "boolean"
+    },
+    "last": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "pattern": "^[A-Z][0-9]{2}$"
+        }
+      ]
+    },
+    "topics": {
+      "type": "object",
+      "patternProperties": {
+        "^[A-Z][0-9]{2}$": {
+          "enum": [
+            "estudiado",
+            "dominado"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "F01": [
+    [
+      "Qué se investigó",
+      "La unidad de análisis fue cada docente o director que interactuó con el prototipo y respondió el SUS. El puntaje describe su percepción de uso en las condiciones de la evaluación."
+    ],
+    [
+      "Qué quedó fuera",
+      "El seguimiento escolar motivó el diseño, pero el estudio no midió cambios en la deserción ni la precisión de un modelo predictivo."
+    ]
+  ],
+  "F02": [
+    [
+      "Cómo leer las cifras",
+      "La cifra mundial cuenta niños y jóvenes fuera de la escuela. En Celendín, las tasas corresponden a la deserción interanual de primaria y secundaria entre 2023 y 2024."
+    ],
+    [
+      "Cómo se obtuvieron las tasas locales",
+      "El informe dividió el número total de desertores entre el total de estudiantes de cada nivel. Los indicadores mundial y local tienen definiciones y denominadores distintos."
+    ]
+  ],
+  "F03": [
+    [
+      "Origen de la discrepancia",
+      "El informe y la presentación consignan 2020. La revisión citada fue publicada en 2024 y recoge datos de un estudio original sobre ocho países, cuyo periodo es alrededor de 2000."
+    ],
+    [
+      "Cómo citar el antecedente",
+      "Si mencionas el rango de 25 % a 35 %, señala que es un dato histórico correspondiente a un grupo de países. Evita presentarlo como tasa regional de 2020."
+    ]
+  ],
+  "F04": [
+    [
+      "Qué aporta cada justificación",
+      "La teoría encuadra la usabilidad, el método la operacionaliza con el SUS y la parte práctica ofrece evidencia para ajustar el prototipo. La justificación social se relaciona con las necesidades de seguimiento escolar."
+    ],
+    [
+      "Vínculo con el ODS",
+      "El informe presenta una relación indirecta con la investigación y la innovación de la meta 9.5. El estudio mide la usabilidad percibida del prototipo."
+    ]
+  ],
+  "C01": [
+    [
+      "Del objetivo general a los específicos",
+      "Los dos primeros objetivos describen por separado a docentes y directores. El tercero compara sus puntajes y el cuarto contrasta si la diferencia de medias alcanza significación estadística."
+    ],
+    [
+      "Dónde seguir el recorrido",
+      "Las Tablas IV a VII responden a los dos primeros objetivos; la Tabla VIII muestra la comparación descriptiva y la Tabla XI presenta el contraste."
+    ]
+  ],
+  "C02": [
+    [
+      "A qué se refieren μD y μR",
+      "μD representa la media poblacional del puntaje SUS de docentes y μR la de directores. Las hipótesis hablan de esas medias, mientras que los resultados proporcionan estimaciones obtenidas con la muestra."
+    ],
+    [
+      "Cómo se decidió el contraste",
+      "La prueba fue bilateral porque contempló diferencias en ambos sentidos. Con p = 0,063 y α = 0,05, no se rechazó H₀. Esa decisión deja abierta la posibilidad de una diferencia y no demuestra equivalencia."
+    ]
+  ],
+  "C03": [
+    [
+      "Qué se midió y cómo se agrupó",
+      "El SUS produce una puntuación numérica global por participante. El perfil identifica la función que ejercía la persona y permite comparar los dos grupos."
+    ],
+    [
+      "Qué permiten interpretar los ítems",
+      "Las afirmaciones del cuestionario cubren distintas percepciones durante el uso. El informe integra las respuestas en un único indicador y no estima resultados independientes para dimensiones."
+    ]
+  ],
+  "T01": [
+    [
+      "Qué exige el contexto de uso",
+      "El marco ISO relaciona la usabilidad con personas, objetivos y condiciones concretas. En este estudio interesa la interacción de perfiles escolares con tareas de consulta y seguimiento."
+    ],
+    [
+      "Qué aporta la escala SUS",
+      "Resume la valoración de la interacción. Para conocer la efectividad o la eficiencia observadas harían falta registros de finalización, errores o tiempos por tarea."
+    ]
+  ],
+  "T02": [
+    [
+      "Por qué se incluyó el TAM",
+      "Ayuda a discutir la utilidad y facilidad de uso percibidas como posibles influencias en la aceptación tecnológica. Esas variables no se midieron en la evaluación."
+    ],
+    [
+      "Qué se simuló",
+      "El prototipo representó resultados de riesgo vinculados con información escolar. Los participantes vieron alertas simuladas y el estudio recogió su valoración de la interfaz."
+    ]
+  ],
+  "T03": [
+    [
+      "Cómo usar los antecedentes",
+      "La similitud de dos medias SUS aporta contexto cuando se aclara quién usó cada herramienta y para qué. En los antecedentes citados, las tareas y los perfiles difieren de los de PREVI-EDU."
+    ],
+    [
+      "Qué compara EduPredict",
+      "El informe lo utiliza como antecedente que examinó un modelo predictivo. La evaluación de PREVI-EDU se centró en la percepción de uso del prototipo."
+    ]
+  ],
+  "M01": [
+    [
+      "Por qué el diseño encaja",
+      "La finalidad fue orientar mejoras prácticas. El enfoque cuantitativo usa puntajes SUS y el corte transversal recoge una valoración en un momento por participante."
+    ],
+    [
+      "Qué identifica la comparación",
+      "Se comparan perfiles preexistentes mediante un diseño no experimental. El análisis describe diferencias de puntaje y no permite atribuirlas a una causa."
+    ]
+  ],
+  "M02": [
+    [
+      "Cómo se conformó la muestra",
+      "La convocatoria incluyó a docentes y directores de la provincia. Se incluyó en el grupo directivo a docentes encargados de la dirección por la función ejercida."
+    ],
+    [
+      "Cómo afecta a la interpretación",
+      "La disponibilidad y la participación voluntaria determinaron quiénes entraron en la muestra. La distribución equilibrada facilita la comparación, pero no establece representatividad."
+    ]
+  ],
+  "M03": [
+    [
+      "Qué cambió entre modalidades",
+      "En presencial se aplicó el SUS inmediatamente después de la interacción. En remoto se enviaron los cuestionarios para su entrega posterior. La base no registra el intervalo individual entre ambas actividades."
+    ],
+    [
+      "Qué resguardos se documentaron",
+      "La participación fue voluntaria, el consentimiento se expresó por WhatsApp y el acceso a las respuestas individuales quedó reservado a los investigadores. El informe registra conformidad del asesor y ausencia de oficio de la UGEL."
+    ]
+  ],
+  "M04": [
+    [
+      "Cómo se adaptó el instrumento",
+      "Se tomó como referencia el formulario en español de CITIC-UCR. Se mantuvieron los diez ítems, las cinco opciones y la puntuación. El ítem 6 se redactó en términos de inconsistencias observadas."
+    ],
+    [
+      "Qué significa el alfa",
+      "El 0,838 aporta evidencia de consistencia interna para las respuestas de los 60 participantes. El informe presenta un cálculo global y no un coeficiente por grupo."
+    ]
+  ],
+  "D01": [
+    [
+      "Para qué sirvieron las entrevistas",
+      "En Empatizar se realizaron seis entrevistas, tres a docentes y tres a directores. Sus respuestas se usaron para identificar necesidades y orientar decisiones de diseño."
+    ],
+    [
+      "Para qué sirvieron los cuestionarios",
+      "En la evaluación se analizaron 60 cuestionarios SUS completos, 30 por perfil, para medir usabilidad percibida. Se desconoce si alguna persona participó en ambas actividades, por lo que no deben sumarse como 66 personas únicas."
+    ],
+    [
+      "Cómo se conectan las cinco etapas",
+      "Empatizar identifica necesidades; definir delimita el problema; idear plantea opciones; prototipar materializa recorridos; evaluar recoge la valoración de quienes interactúan con el prototipo."
+    ]
+  ],
+  "D02": [
+    [
+      "De las necesidades a los requisitos",
+      "Las seis necesidades abarcan registro oportuno, consulta conjunta de datos, comprensión de señales, continuidad de acciones, ámbitos por perfil y navegación sencilla."
+    ],
+    [
+      "Qué documentan las tareas",
+      "Las seis tareas de referencia vinculan necesidades con recorridos concretos. El informe las usa para describir el diseño y orientar futuras comprobaciones por tarea."
+    ]
+  ],
+  "D03": [
+    [
+      "Qué vio el participante",
+      "Una interfaz interactiva que permite recorrer funciones académicas y preventivas. Las señales de riesgo se mostraron mediante simulación."
+    ],
+    [
+      "Cómo se describe una versión futura",
+      "El Anexo 7 plantea una API, capas y persistencia en una unidad de despliegue. Es un escenario de implementación y se mantiene separado de lo que se evaluó."
+    ]
+  ],
+  "R01": [
+    [
+      "Qué muestra el centro de los datos",
+      "La media de 78,7 puntos representa el promedio del grupo docente. La mediana de 78,75 ubica el centro de la distribución ordenada."
+    ],
+    [
+      "Cómo leer la valoración favorable",
+      "Veintisiete de treinta docentes se ubicaron en bueno o excelente. Las tres valoraciones marginales muestran experiencias menos favorables, aunque el SUS global no identifica dónde encontraron dificultades."
+    ]
+  ],
+  "R02": [
+    [
+      "Lectura del puntaje",
+      "La media de 82,6 puntos supera el corte de excelente adoptado. La clasificación de la media resume el nivel del promedio del grupo."
+    ],
+    [
+      "Lectura de la distribución",
+      "Dieciséis directores estuvieron en excelente, trece en bueno y uno en marginal. El 96,7 % suma las categorías bueno y excelente."
+    ]
+  ],
+  "R03": [
+    [
+      "Ejemplo didáctico",
+      "En un ítem impar, una respuesta de 4 aporta 3 puntos recodificados. En uno par, una respuesta de 2 también aporta 3. Estos valores ilustran la regla y no corresponden a un participante."
+    ],
+    [
+      "Cómo interpretar los cortes",
+      "El SUS va de 0 a 100 puntos. El informe agrupa los puntajes individuales con cortes adoptados para el estudio y usa 68 como una referencia de interpretación."
+    ]
+  ],
+  "R04": [
+    [
+      "De la diferencia a la prueba",
+      "La diferencia se calcula como media de directores menos media de docentes. La prueba t bilateral compara la diferencia con su error estándar. Shapiro-Wilk y Levene se usaron para examinar los supuestos respectivos."
+    ],
+    [
+      "Qué indica el intervalo",
+      "El intervalo del 95 % incluye cero y también admite diferencias positivas. Con p = 0,06304 y α = 0,05 no se rechazó H₀. La base no permite verificar si hubo dependencia por institución o sesión."
+    ]
+  ],
+  "R05": [
+    [
+      "Qué aporta cada medida",
+      "Media y mediana resumen el centro, y la desviación estándar describe la dispersión. Los porcentajes indican cuántos participantes quedaron en cada categoría."
+    ],
+    [
+      "Cómo conectar la inferencia",
+      "El error estándar cuantifica la incertidumbre de la diferencia estimada. La t la expresa respecto de ese error, el intervalo muestra su precisión y d expresa la diferencia en unidades de desviación estándar."
+    ]
+  ],
+  "Q01": [
+    [
+      "Cómo responden las conclusiones",
+      "Los primeros dos objetivos describen valoraciones favorables. El tercero cuantifica la ventaja descriptiva y el cuarto establece que la evidencia fue insuficiente para una diferencia estadísticamente significativa."
+    ],
+    [
+      "Aporte para la siguiente etapa",
+      "Las cifras permiten comparar nuevas evaluaciones del prototipo. El estudio respalda una línea base de percepción de uso bajo las condiciones evaluadas."
+    ]
+  ],
+  "Q02": [
+    [
+      "Qué observar en el siguiente piloto",
+      "Identificar qué tareas se completan, cuánto tardan, dónde hay errores y cuándo se solicita ayuda. Una nueva aplicación del SUS permite valorar la percepción después de los ajustes."
+    ],
+    [
+      "Qué registrar y con quién coordinar",
+      "Documentar versión, modalidad, sesión y condiciones de uso. Cualquier integración con sistemas oficiales requiere explorar los canales autorizados con las entidades correspondientes."
+    ]
+  ],
+  "J01": [
+    [
+      "Cómo responder sobre el prototipo",
+      "Describe lo que usaron los participantes, precisa que las alertas eran simuladas y explica qué dato aporta el SUS. Reconoce que el efecto sobre la deserción requiere otra evaluación."
+    ],
+    [
+      "Cómo responder sobre la comparación",
+      "Menciona la diferencia, el intervalo y el criterio de significación. Si el jurado pregunta por equivalencia o causalidad, recuerda el diseño, el muestreo y los registros faltantes."
+    ]
+  ],
+  "J02": [
+    [
+      "Por qué importan los campos faltantes",
+      "Sin institución o sesión, es imposible examinar si algunas respuestas estaban agrupadas. Sin fecha individual y modalidad, no se puede estimar el efecto del tiempo transcurrido hasta responder."
+    ],
+    [
+      "Qué requeriría una evaluación posterior",
+      "Registrar contexto y versión por persona, e incorporar tareas observadas si se quieren estimar tiempos, errores y finalización. Evaluar la reducción de la deserción implica un diseño distinto."
+    ]
+  ]
+}

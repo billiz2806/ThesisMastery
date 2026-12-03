@@ -1,0 +1,486 @@
+{
+  "F01": [
+    [
+      "compass",
+      "Objeto de estudio",
+      "Usabilidad percibida",
+      "Valoración del prototipo por quienes lo utilizaron."
+    ],
+    [
+      "nodes",
+      "Contexto",
+      "Celendín · 2026",
+      "Docentes y directores de instituciones educativas."
+    ],
+    [
+      "shield",
+      "Alcance",
+      "Seguimiento escolar",
+      "Investigación aplicada con un prototipo de apoyo."
+    ]
+  ],
+  "F02": [
+    [
+      "compass",
+      "Mundo · 2024",
+      "273 millones",
+      "Niños y jóvenes fuera de la escuela."
+    ],
+    [
+      "book",
+      "Celendín · primaria",
+      "0,95 %",
+      "98 de 10 322 estudiantes entre 2023 y 2024."
+    ],
+    [
+      "chart",
+      "Celendín · secundaria",
+      "4,22 %",
+      "351 de 8 319 estudiantes entre 2023 y 2024."
+    ]
+  ],
+  "F03": [
+    [
+      "clock",
+      "Fuente original",
+      "Alrededor de 2000",
+      "El rango de 25 % a 35 % corresponde a un grupo de ocho países."
+    ],
+    [
+      "clipboard",
+      "Informe y diapositiva",
+      "2020",
+      "Los materiales lo consignan así. Conserva la discrepancia al estudiar."
+    ]
+  ],
+  "F04": [
+    [
+      "book",
+      "Fundamento",
+      "Teórica y metodológica",
+      "Marco de usabilidad y aplicación del SUS."
+    ],
+    [
+      "nodes",
+      "Aplicación",
+      "Práctica y social",
+      "Orientación del seguimiento escolar y del desarrollo del prototipo."
+    ],
+    [
+      "compass",
+      "Vinculación indirecta",
+      "ODS 9 · meta 9.5",
+      "La justificación económica independiente sigue sin respaldo específico."
+    ]
+  ],
+  "C01": [
+    [
+      "message",
+      "Pregunta",
+      "¿Difieren los perfiles?",
+      "Cómo valoran docentes y directores la usabilidad percibida de la aplicación web."
+    ],
+    [
+      "compass",
+      "Objetivo general",
+      "Determinar las diferencias",
+      "Evaluar cada grupo, comparar los puntajes globales y contrastar la diferencia."
+    ]
+  ],
+  "C02": [
+    [
+      "shield",
+      "Hipótesis nula",
+      "H₀ · μD = μR",
+      "Las medias del puntaje SUS de docentes y directores son iguales."
+    ],
+    [
+      "nodes",
+      "Hipótesis alternativa",
+      "H₁ · μD ≠ μR",
+      "Las medias difieren. El contraste es bilateral y contempla cualquiera de las dos direcciones."
+    ]
+  ],
+  "C03": [
+    [
+      "book",
+      "Variable de estudio",
+      "Usabilidad percibida",
+      "Indicador: puntaje SUS global de 0 a 100."
+    ],
+    [
+      "nodes",
+      "Variable de agrupación",
+      "Perfil",
+      "Clasificación nominal: docente o director."
+    ],
+    [
+      "chart",
+      "Unidad de resultado",
+      "Un puntaje global",
+      "El análisis no reporta resultados separados por dimensión."
+    ]
+  ],
+  "T01": [
+    [
+      "book",
+      "ISO 9241-11",
+      "Contexto de uso",
+      "Efectividad, eficiencia y satisfacción forman parte del marco de usabilidad."
+    ],
+    [
+      "clipboard",
+      "Medición del estudio",
+      "SUS",
+      "Recoge la percepción global de uso. La experiencia de usuario abarca un campo más amplio."
+    ]
+  ],
+  "T02": [
+    [
+      "nodes",
+      "Marco de aceptación",
+      "TAM",
+      "Aporta contexto teórico a la discusión. Sus constructos no se midieron."
+    ],
+    [
+      "layers",
+      "Planteamiento tecnológico",
+      "Aprendizaje automático",
+      "La aplicación evaluada mostró alertas simuladas."
+    ]
+  ],
+  "T03": [
+    [
+      "book",
+      "Bhattacharya y colaboradores",
+      "76,86 puntos",
+      "Herramienta para monitoreo en aulas."
+    ],
+    [
+      "book",
+      "Escobar y colaboradores",
+      "82 puntos",
+      "Aplicación educativa móvil evaluada por estudiantes."
+    ],
+    [
+      "shield",
+      "Cómo compararlos",
+      "Contexto y tareas",
+      "Los puntajes aportan referencias. EduPredict es un contraste sobre evaluación predictiva."
+    ]
+  ],
+  "M01": [
+    [
+      "compass",
+      "Tipo y enfoque",
+      "Aplicada · cuantitativa",
+      "Se busca orientar mejoras con puntajes SUS."
+    ],
+    [
+      "clipboard",
+      "Diseño",
+      "No experimental · transversal",
+      "Sin manipulación y una medición por persona."
+    ],
+    [
+      "chart",
+      "Alcance",
+      "Descriptivo-comparativo",
+      "Se describen y comparan los grupos."
+    ]
+  ],
+  "M02": [
+    [
+      "nodes",
+      "Muestra",
+      "30 + 30",
+      "Docentes y directores o encargados de dirección."
+    ],
+    [
+      "compass",
+      "Selección",
+      "Por conveniencia",
+      "Participación voluntaria y disponibilidad."
+    ],
+    [
+      "check",
+      "Criterios",
+      "Interacción, consentimiento y SUS completo",
+      "Participantes de instituciones educativas del ámbito de estudio."
+    ]
+  ],
+  "M03": [
+    [
+      "clock",
+      "Presencial",
+      "≈45 min",
+      "SUS al final de la interacción."
+    ],
+    [
+      "message",
+      "Remota",
+      "3 sesiones · 30–40 min",
+      "Sesiones por Zoom y entrega posterior del SUS."
+    ],
+    [
+      "shield",
+      "Resguardo",
+      "Consentimiento y anonimato",
+      "Consentimiento por WhatsApp y acceso reservado. No hubo oficio de autorización de UGEL."
+    ]
+  ],
+  "M04": [
+    [
+      "clipboard",
+      "Instrumento",
+      "10 ítems · 5 opciones",
+      "SUS de Brooke, adaptado con referencia al formulario en español de CITIC-UCR."
+    ],
+    [
+      "chart",
+      "Consistencia interna",
+      "α = 0,838",
+      "Resultado global redondeado sobre 60 cuestionarios."
+    ],
+    [
+      "shield",
+      "Alcance",
+      "Alfa global",
+      "El ítem 6 se ajustó. El informe no presenta alfa por perfil."
+    ]
+  ],
+  "D01": [
+    [
+      "message",
+      "Empatizar",
+      "6 entrevistas",
+      "Tres por perfil para conocer necesidades."
+    ],
+    [
+      "clipboard",
+      "Evaluar",
+      "60 cuestionarios",
+      "Treinta por perfil. Se desconoce si hubo participantes comunes entre ambas actividades."
+    ],
+    [
+      "nodes",
+      "Design Thinking",
+      "Cinco etapas",
+      "Empatizar, definir, idear, prototipar y evaluar."
+    ]
+  ],
+  "D02": [
+    [
+      "compass",
+      "Necesidades",
+      "N01–N03",
+      "Registro oportuno, información conjunta y comprensión del caso."
+    ],
+    [
+      "nodes",
+      "Necesidades",
+      "N04–N06",
+      "Continuidad, ámbito por perfil y sencillez de uso."
+    ],
+    [
+      "clipboard",
+      "Recorrido de referencia",
+      "T01–T06",
+      "Acceso, asistencia, notas, riesgo, seguimiento y reportes."
+    ]
+  ],
+  "D03": [
+    [
+      "layers",
+      "Prototipo evaluado",
+      "HTML · CSS · JavaScript",
+      "Interacción con alertas simuladas y sin integración oficial con SIAGIE."
+    ],
+    [
+      "nodes",
+      "Arquitectura futura",
+      "Monolito modular",
+      "Backend por capas, API y persistencia en el diseño propuesto."
+    ],
+    [
+      "shield",
+      "Límite documental",
+      "Versión por participante",
+      "El estudio no conservó la versión exacta que usó cada persona."
+    ]
+  ],
+  "R01": [
+    [
+      "chart",
+      "Docentes · n = 30",
+      "78,7 puntos",
+      "Media SUS; mediana 78,75 y DE 8,11."
+    ],
+    [
+      "check",
+      "Bueno o excelente",
+      "90 %",
+      "27 de 30: 10 excelentes, 17 buenos y 3 marginales."
+    ],
+    [
+      "compass",
+      "Puntajes observados",
+      "65–97,5",
+      "Rango del puntaje SUS del grupo."
+    ]
+  ],
+  "R02": [
+    [
+      "chart",
+      "Directores · n = 30",
+      "82,6 puntos",
+      "Media SUS; mediana 83,75 y DE 7,89."
+    ],
+    [
+      "check",
+      "Bueno o excelente",
+      "96,7 %",
+      "29 de 30: 16 excelentes, 13 buenos y 1 marginal."
+    ],
+    [
+      "compass",
+      "Puntajes observados",
+      "67,5–97,5",
+      "Rango del puntaje SUS del grupo."
+    ]
+  ],
+  "R03": [
+    [
+      "clipboard",
+      "Recodificación",
+      "Impares x − 1 · pares 5 − x",
+      "Suma las contribuciones y multiplícalas por 2,5."
+    ],
+    [
+      "chart",
+      "Unidad",
+      "0 a 100 puntos",
+      "El resultado se expresa en puntos SUS."
+    ],
+    [
+      "book",
+      "Cortes adoptados",
+      "68 y 80,2 puntos",
+      "68 es el límite inferior de bueno; excelente empieza por encima de 80,2."
+    ]
+  ],
+  "R04": [
+    [
+      "chart",
+      "Diferencia de medias",
+      "+3,92 puntos",
+      "Directores menos docentes."
+    ],
+    [
+      "nodes",
+      "Prueba bilateral",
+      "p = 0,06304",
+      "t(58) = 1,89533 y d de Cohen = 0,489."
+    ],
+    [
+      "shield",
+      "Intervalo de confianza",
+      "−0,220 a 8,05",
+      "El IC del 95 % incluye cero. No permite establecer equivalencia."
+    ]
+  ],
+  "R05": [
+    [
+      "chart",
+      "Descriptivos",
+      "Centro y dispersión",
+      "Media, mediana, desviación estándar y proporciones."
+    ],
+    [
+      "clipboard",
+      "Comparación",
+      "Error estándar, t, IC y d",
+      "Relaciona las fórmulas con las tablas del informe."
+    ],
+    [
+      "shield",
+      "Ejercicios",
+      "Hipotético u oficial",
+      "Identifica el origen de cada cifra antes de interpretar un ejercicio."
+    ]
+  ],
+  "Q01": [
+    [
+      "check",
+      "OE1 y OE2",
+      "Valoración favorable",
+      "Docentes y directores valoraron el uso del prototipo favorablemente."
+    ],
+    [
+      "chart",
+      "OE3 y OE4",
+      "Ventaja descriptiva",
+      "La media fue mayor en directores; la evidencia fue insuficiente para establecer una diferencia significativa."
+    ],
+    [
+      "compass",
+      "Aporte",
+      "Línea base",
+      "Orienta nuevas pruebas de usabilidad."
+    ]
+  ],
+  "Q02": [
+    [
+      "clipboard",
+      "Siguiente evaluación",
+      "Observar tareas",
+      "Registrar finalización, tiempos, errores y ayuda, y repetir el SUS."
+    ],
+    [
+      "nodes",
+      "Diseño del piloto",
+      "Ampliar y registrar",
+      "Incluir más instituciones y registrar modalidad, versión y sesión."
+    ],
+    [
+      "layers",
+      "Interoperabilidad",
+      "Canales autorizados",
+      "Evaluar la viabilidad de intercambio de datos con MINEDU y UGEL."
+    ]
+  ],
+  "J01": [
+    [
+      "shield",
+      "Alcance",
+      "Percepción, desempeño y predicción",
+      "Explica qué midió el SUS y qué requiere otra evaluación."
+    ],
+    [
+      "message",
+      "Comparación",
+      "Evidencia y límites",
+      "Prepara respuestas sobre conveniencia, independencia, modalidades y equivalencia."
+    ]
+  ],
+  "J02": [
+    [
+      "clipboard",
+      "Información no registrada",
+      "Contexto por persona",
+      "Versión, modalidad, institución, sesión y fecha de respuesta."
+    ],
+    [
+      "nodes",
+      "Grupo directivo",
+      "Cantidad de encargados",
+      "La base no permite identificar cuántos participaron."
+    ],
+    [
+      "shield",
+      "Información no medida",
+      "Desempeño y deserción",
+      "Quedaron sin medir los tiempos, los errores, el éxito por tarea y la reducción del abandono."
+    ]
+  ]
+}

@@ -1,0 +1,492 @@
+[
+  {
+    "id": "GL01",
+    "ref": "F01",
+    "term": "Unidad de análisis",
+    "definition": "Entidad a la que corresponde cada observación analizada.",
+    "example": "Cada docente o director que contestó el SUS."
+  },
+  {
+    "id": "GL02",
+    "ref": "D02",
+    "term": "Seguimiento escolar",
+    "definition": "Registro y revisión de acciones sobre la trayectoria de un estudiante.",
+    "example": "Consultar antecedentes y dejar constancia de una acción."
+  },
+  {
+    "id": "GL03",
+    "ref": "F02",
+    "term": "Deserción interanual",
+    "definition": "Salida registrada entre dos periodos escolares según la definición del indicador.",
+    "example": "Cálculos distritales 2023–2024 para Celendín."
+  },
+  {
+    "id": "GL04",
+    "ref": "F01",
+    "term": "Brecha de conocimiento",
+    "definition": "Pregunta relevante aún sin respuesta en el contexto estudiado.",
+    "example": "Se desconocía cómo valoraban el prototipo ambos perfiles."
+  },
+  {
+    "id": "GL05",
+    "ref": "F04",
+    "term": "Justificación",
+    "definition": "Razones teóricas, prácticas, metodológicas o sociales que sustentan un estudio.",
+    "example": "El SUS aporta una referencia para mejorar el diseño."
+  },
+  {
+    "id": "GL06",
+    "ref": "F01",
+    "term": "Delimitación",
+    "definition": "Fijación de los límites de población, lugar, tiempo y objeto.",
+    "example": "Perfiles escolares de Celendín durante 2026."
+  },
+  {
+    "id": "GL07",
+    "ref": "C01",
+    "term": "Problema general",
+    "definition": "Pregunta que organiza el análisis de la investigación.",
+    "example": "Qué diferencias existen entre docentes y directores."
+  },
+  {
+    "id": "GL08",
+    "ref": "C01",
+    "term": "Objetivo general",
+    "definition": "Propósito principal al que responden los análisis.",
+    "example": "Determinar diferencias en la usabilidad percibida."
+  },
+  {
+    "id": "GL09",
+    "ref": "C01",
+    "term": "Objetivos específicos",
+    "definition": "Resultados parciales que desarrollan el objetivo general.",
+    "example": "Describir ambos perfiles, comparar y contrastar."
+  },
+  {
+    "id": "GL10",
+    "ref": "C02",
+    "term": "Hipótesis bilateral",
+    "definition": "Afirmación alternativa de que dos parámetros difieren en cualquier sentido.",
+    "example": "La media SUS de un perfil puede quedar por encima o debajo de la otra."
+  },
+  {
+    "id": "GL11",
+    "ref": "C03",
+    "term": "Variable de estudio",
+    "definition": "Característica principal que se busca medir.",
+    "example": "La usabilidad percibida."
+  },
+  {
+    "id": "GL12",
+    "ref": "C03",
+    "term": "Variable de agrupación",
+    "definition": "Característica que delimita los grupos comparados.",
+    "example": "Perfil docente o directivo declarado."
+  },
+  {
+    "id": "GL13",
+    "ref": "C03",
+    "term": "Operacionalización",
+    "definition": "Definición del procedimiento para observar un concepto.",
+    "example": "Diez respuestas recodificadas dan un puntaje SUS global."
+  },
+  {
+    "id": "GL14",
+    "ref": "T01",
+    "term": "Usabilidad",
+    "definition": "Grado en que usuarios específicos alcanzan objetivos con efectividad, eficiencia y satisfacción en contexto.",
+    "example": "El estudio recogió percepción del uso, una medida distinta del éxito por tarea."
+  },
+  {
+    "id": "GL15",
+    "ref": "T01",
+    "term": "Contexto de uso",
+    "definition": "Conjunto de usuarios, objetivos, tareas, recursos y condiciones de interacción.",
+    "example": "Seguimiento escolar desde un perfil y una institución."
+  },
+  {
+    "id": "GL16",
+    "ref": "T01",
+    "term": "Experiencia de usuario",
+    "definition": "Percepciones y respuestas que resultan del uso o uso previsto de un sistema.",
+    "example": "La valoración SUS cubre una parte de la experiencia del prototipo."
+  },
+  {
+    "id": "GL17",
+    "ref": "T02",
+    "term": "TAM",
+    "definition": "Modelo de aceptación tecnológica que relaciona utilidad y facilidad percibidas con intención de uso.",
+    "example": "Sirve como marco de discusión; sus constructos no se midieron aquí."
+  },
+  {
+    "id": "GL18",
+    "ref": "M04",
+    "term": "SUS",
+    "definition": "Cuestionario de diez ítems para la valoración global de usabilidad percibida.",
+    "example": "Se aplicó tras la interacción con el prototipo."
+  },
+  {
+    "id": "GL19",
+    "ref": "T02",
+    "term": "Aprendizaje automático",
+    "definition": "Técnicas computacionales que aprenden patrones a partir de datos.",
+    "example": "El prototipo mostró alertas simuladas, sin entrenar un modelo."
+  },
+  {
+    "id": "GL20",
+    "ref": "T03",
+    "term": "Exactitud",
+    "definition": "Proporción total de predicciones correctas sobre las evaluadas.",
+    "example": "Es una métrica del antecedente predictivo, no un resultado de la tesis."
+  },
+  {
+    "id": "GL21",
+    "ref": "T03",
+    "term": "Precisión",
+    "definition": "Proporción de positivos verdaderos entre los predichos como positivos, en el contexto de clasificación.",
+    "example": "No se estimó para PREVI-EDU."
+  },
+  {
+    "id": "GL22",
+    "ref": "D03",
+    "term": "Aplicación web",
+    "definition": "Software cuya interfaz se usa a través del navegador.",
+    "example": "Los usuarios interactuaron con una representación web del recorrido."
+  },
+  {
+    "id": "GL23",
+    "ref": "M01",
+    "term": "Investigación aplicada",
+    "definition": "Estudio dirigido a responder una necesidad concreta mediante evidencia.",
+    "example": "Orienta mejoras del prototipo."
+  },
+  {
+    "id": "GL24",
+    "ref": "M01",
+    "term": "Enfoque cuantitativo",
+    "definition": "Estrategia que convierte las observaciones en datos numéricos para analizarlos.",
+    "example": "Se compararon puntajes SUS."
+  },
+  {
+    "id": "GL25",
+    "ref": "M01",
+    "term": "Diseño no experimental",
+    "definition": "Diseño que observa las variables sin manipular la condición de interés.",
+    "example": "El perfil corresponde a una función preexistente."
+  },
+  {
+    "id": "GL26",
+    "ref": "M01",
+    "term": "Corte transversal",
+    "definition": "Medición realizada en un momento o periodo sin seguimiento repetido de la persona.",
+    "example": "Cada participante aportó una valoración principal."
+  },
+  {
+    "id": "GL27",
+    "ref": "M01",
+    "term": "Alcance descriptivo-comparativo",
+    "definition": "Estrategia que describe grupos y examina sus diferencias.",
+    "example": "Descriptivos por perfil y contraste bilateral."
+  },
+  {
+    "id": "GL28",
+    "ref": "M02",
+    "term": "Conveniencia",
+    "definition": "Selección no probabilística basada en disponibilidad y acceso.",
+    "example": "Participaron 30 docentes y 30 directores disponibles."
+  },
+  {
+    "id": "GL29",
+    "ref": "M04",
+    "term": "Validez",
+    "definition": "Evidencia que respalda la interpretación de una puntuación para un uso concreto.",
+    "example": "Adaptar el instrumento no equivale a validar de nuevo todas sus propiedades."
+  },
+  {
+    "id": "GL30",
+    "ref": "M04",
+    "term": "Consistencia interna",
+    "definition": "Grado de relación entre respuestas de los ítems de una escala.",
+    "example": "Se reportó alfa global de 0,838."
+  },
+  {
+    "id": "GL31",
+    "ref": "M03",
+    "term": "Consentimiento",
+    "definition": "Aceptación voluntaria tras conocer la información pertinente sobre participar.",
+    "example": "Se manifestó por WhatsApp según el informe."
+  },
+  {
+    "id": "GL32",
+    "ref": "M03",
+    "term": "Anonimización",
+    "definition": "Tratamiento de datos orientado a evitar la identificación de las personas.",
+    "example": "La base de análisis utilizó códigos y tuvo acceso restringido."
+  },
+  {
+    "id": "GL33",
+    "ref": "D01",
+    "term": "Design Thinking",
+    "definition": "Proceso iterativo de diseño centrado en necesidades de las personas usuarias.",
+    "example": "Empatizar, definir, idear, prototipar y evaluar."
+  },
+  {
+    "id": "GL34",
+    "ref": "D03",
+    "term": "Wireframe",
+    "definition": "Esquema preliminar de la estructura de una pantalla.",
+    "example": "El Anexo 7 documenta diez wireframes."
+  },
+  {
+    "id": "GL35",
+    "ref": "D03",
+    "term": "Mockup",
+    "definition": "Representación de la apariencia de una interfaz.",
+    "example": "Se usó para materializar la propuesta de pantalla."
+  },
+  {
+    "id": "GL36",
+    "ref": "D03",
+    "term": "Prototipo interactivo",
+    "definition": "Representación que permite ensayar acciones y navegación.",
+    "example": "Los participantes recorrieron funciones con alertas simuladas."
+  },
+  {
+    "id": "GL37",
+    "ref": "D02",
+    "term": "Requisito funcional",
+    "definition": "Conducta o servicio que se espera del sistema.",
+    "example": "Registrar asistencia o acciones de seguimiento."
+  },
+  {
+    "id": "GL38",
+    "ref": "D02",
+    "term": "Requisito no funcional",
+    "definition": "Condición o atributo que debe cumplir el sistema.",
+    "example": "Sencillez, claridad y adaptación del recorrido."
+  },
+  {
+    "id": "GL39",
+    "ref": "D02",
+    "term": "Caso de uso",
+    "definition": "Descripción de cómo un actor interactúa con el sistema para alcanzar un objetivo.",
+    "example": "Consultar una alerta y revisar su historial."
+  },
+  {
+    "id": "GL40",
+    "ref": "D02",
+    "term": "Regla de negocio",
+    "definition": "Condición del dominio que gobierna una operación.",
+    "example": "Delimitar acciones según institución y perfil."
+  },
+  {
+    "id": "GL41",
+    "ref": "D03",
+    "term": "Monolito modular",
+    "definition": "Aplicación desplegada como una unidad con límites internos por módulos.",
+    "example": "Arquitectura planteada para una implementación futura."
+  },
+  {
+    "id": "GL42",
+    "ref": "D03",
+    "term": "API",
+    "definition": "Interfaz que define operaciones e intercambio de datos entre componentes.",
+    "example": "Se plantea una API como parte de la arquitectura futura."
+  },
+  {
+    "id": "GL43",
+    "ref": "D03",
+    "term": "Interoperabilidad",
+    "definition": "Capacidad de intercambiar información útil entre sistemas conforme a acuerdos y permisos.",
+    "example": "No se acreditó una conexión oficial con SIAGIE."
+  },
+  {
+    "id": "GL44",
+    "ref": "D03",
+    "term": "Alerta simulada",
+    "definition": "Señal de riesgo de demostración que no proviene de una predicción validada.",
+    "example": "Permite ensayar la consulta de casos."
+  },
+  {
+    "id": "GL45",
+    "ref": "R03",
+    "term": "Puntaje SUS",
+    "definition": "Suma recodificada de los diez ítems multiplicada por 2,5.",
+    "example": "Se expresa en puntos de 0 a 100."
+  },
+  {
+    "id": "GL46",
+    "ref": "R01",
+    "term": "Media",
+    "definition": "Suma de valores dividida entre el número de observaciones.",
+    "example": "78,7 puntos en docentes."
+  },
+  {
+    "id": "GL47",
+    "ref": "R02",
+    "term": "Mediana",
+    "definition": "Valor que divide la distribución ordenada en dos mitades.",
+    "example": "83,75 puntos en directores según el Cuadro 6."
+  },
+  {
+    "id": "GL48",
+    "ref": "R01",
+    "term": "Desviación estándar",
+    "definition": "Medida de dispersión típica respecto de la media.",
+    "example": "8,11 puntos en docentes."
+  },
+  {
+    "id": "GL49",
+    "ref": "R01",
+    "term": "Frecuencia",
+    "definition": "Número de observaciones de una categoría.",
+    "example": "27 docentes en bueno o excelente."
+  },
+  {
+    "id": "GL50",
+    "ref": "R02",
+    "term": "Porcentaje",
+    "definition": "Proporción expresada por cada cien.",
+    "example": "29 de 30 directores equivalen a 96,7 % redondeado."
+  },
+  {
+    "id": "GL51",
+    "ref": "R04",
+    "term": "Normalidad",
+    "definition": "Conformidad de una distribución con una distribución normal.",
+    "example": "Se examinó mediante Shapiro-Wilk por perfil."
+  },
+  {
+    "id": "GL52",
+    "ref": "R04",
+    "term": "Homogeneidad de varianzas",
+    "definition": "Igualdad de las varianzas poblacionales bajo el supuesto del contraste agrupado.",
+    "example": "Levene no detectó diferencia estadísticamente significativa."
+  },
+  {
+    "id": "GL53",
+    "ref": "J02",
+    "term": "Independencia",
+    "definition": "Supuesto de que una observación no aporta dependencia estadística a otra.",
+    "example": "La base no permite examinar agrupación por institución o sesión."
+  },
+  {
+    "id": "GL54",
+    "ref": "R04",
+    "term": "Prueba t bilateral",
+    "definition": "Contraste de una diferencia de medias en ambas direcciones.",
+    "example": "t(58) = 1,90 y p = 0,063."
+  },
+  {
+    "id": "GL55",
+    "ref": "R04",
+    "term": "Intervalo de confianza",
+    "definition": "Rango estimado mediante un procedimiento con cobertura de largo plazo fijada.",
+    "example": "IC del 95 % de −0,22 a 8,05."
+  },
+  {
+    "id": "GL56",
+    "ref": "R04",
+    "term": "Tamaño del efecto",
+    "definition": "Medida de magnitud de una diferencia o relación.",
+    "example": "d de Cohen = 0,489."
+  },
+  {
+    "id": "GL57",
+    "ref": "R05",
+    "term": "Potencia",
+    "definition": "Probabilidad de detectar un efecto especificado bajo el diseño y sus supuestos.",
+    "example": "El informe considera cerca de 80 % para d ≈ 0,74."
+  },
+  {
+    "id": "GL58",
+    "ref": "Q01",
+    "term": "Trazabilidad",
+    "definition": "Relación verificable entre objetivo, método, evidencia y conclusión.",
+    "example": "OE4 remite al contraste de la Tabla XI."
+  },
+  {
+    "id": "GL59",
+    "ref": "M02",
+    "term": "Generalización",
+    "definition": "Extensión de una inferencia desde la muestra hacia una población.",
+    "example": "La selección por conveniencia limita esa extensión."
+  },
+  {
+    "id": "GL60",
+    "ref": "M02",
+    "term": "Validez externa",
+    "definition": "Grado en que una inferencia se aplica a otras personas o contextos.",
+    "example": "Se debe distinguir la muestra local de una población más amplia."
+  },
+  {
+    "id": "GL61",
+    "ref": "Q01",
+    "term": "Línea base",
+    "definition": "Medición de referencia para comparar evaluaciones futuras.",
+    "example": "SUS de la versión evaluada del prototipo."
+  },
+  {
+    "id": "GL62",
+    "ref": "J02",
+    "term": "Limitaciones",
+    "definition": "Condiciones que acotan lo que puede inferirse con la evidencia disponible.",
+    "example": "Faltan datos de institución, modalidad y sesión por persona."
+  },
+  {
+    "id": "GL63",
+    "ref": "Q02",
+    "term": "Piloto",
+    "definition": "Evaluación acotada que comprueba procedimientos antes de un despliegue más amplio.",
+    "example": "Propuesta de ensayar tareas con una versión estable."
+  },
+  {
+    "id": "GL64",
+    "ref": "Q02",
+    "term": "Trabajo futuro",
+    "definition": "Acciones que quedan por ejecutar para ampliar o comprobar un hallazgo.",
+    "example": "Repetir SUS, observar tareas y evaluar interoperabilidad."
+  },
+  {
+    "id": "GL65",
+    "ref": "J01",
+    "term": "Afirmación y evidencia",
+    "definition": "Relación entre una respuesta y el dato que la respalda.",
+    "example": "Vincular la decisión estadística con la Tabla XI."
+  },
+  {
+    "id": "GL66",
+    "ref": "J01",
+    "term": "Repregunta",
+    "definition": "Pregunta posterior que comprueba el fundamento o alcance de una respuesta.",
+    "example": "Después del valor p, explicar el intervalo de confianza."
+  },
+  {
+    "id": "GL67",
+    "ref": "Q01",
+    "term": "Alcance de resultados",
+    "definition": "Conjunto de afirmaciones compatibles con el diseño y las medidas tomadas.",
+    "example": "Percepción del prototipo, sin predicción validada."
+  },
+  {
+    "id": "GL68",
+    "ref": "C01",
+    "term": "Coherencia científica",
+    "definition": "Correspondencia entre pregunta, objetivos, variables, método y conclusiones.",
+    "example": "El SUS responde a una pregunta de percepción de uso."
+  },
+  {
+    "id": "GL69",
+    "ref": "J01",
+    "term": "Defensa estadística",
+    "definition": "Explicación razonada del contraste, sus supuestos y límites.",
+    "example": "Interpretar juntos diferencia, p, IC y d."
+  },
+  {
+    "id": "GL70",
+    "ref": "J02",
+    "term": "Riesgo de interpretación",
+    "definition": "Posibilidad de atribuir al dato un significado que la evidencia no respalda.",
+    "example": "Confundir falta de significación con equivalencia."
+  }
+]

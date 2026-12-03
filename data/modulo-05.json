@@ -1,0 +1,250 @@
+{
+  "id": 5,
+  "name": "Desarrollo tecnológico",
+  "concepts": [
+    "Design Thinking",
+    "Wireframe",
+    "Mockup",
+    "Prototipo interactivo",
+    "Requisito funcional",
+    "Requisito no funcional",
+    "Caso de uso",
+    "Regla de negocio",
+    "Monolito modular",
+    "API",
+    "Interoperabilidad",
+    "Alerta simulada"
+  ],
+  "essentials": [
+    [
+      "Empatizar",
+      "6 entrevistas: 3 por perfil",
+      "Anexo 7, etapa 1"
+    ],
+    [
+      "Priorización",
+      "8 propuestas; 42 casos de uso documentados",
+      "Anexo 7, etapa 3"
+    ],
+    [
+      "Prototipar",
+      "10 wireframes",
+      "Anexo 7, etapa 4"
+    ]
+  ],
+  "panels": [
+    {
+      "kind": "flow",
+      "title": "Del diseño centrado en usuarios a la evaluación",
+      "source": "Informe, Anexo 7, etapas 1 a 5",
+      "items": [
+        [
+          "Empatizar",
+          "Entrevistas y mapas de empatía; dificultades para consultar y reconstruir acciones.",
+          "D01"
+        ],
+        [
+          "Definir",
+          "Pregunta de diseño, necesidades N01–N06, hallazgos I01–I05 y requisitos.",
+          "D02"
+        ],
+        [
+          "Idear",
+          "Ocho propuestas, priorización documentada y 42 casos de uso.",
+          "D02"
+        ],
+        [
+          "Prototipar",
+          "Diez wireframes, mockups e interacción visible por perfiles.",
+          "D03"
+        ],
+        [
+          "Evaluar",
+          "Sesiones con personas usuarias y 60 cuestionarios SUS completos.",
+          "M03"
+        ]
+      ]
+    },
+    {
+      "kind": "matrix",
+      "title": "Trazabilidad de requisitos y funciones",
+      "source": "Informe, Anexo 7, Cuadros 2–3 y catálogo",
+      "columns": [
+        "Necesidad",
+        "Respuesta prevista",
+        "Requisitos"
+      ],
+      "rows": [
+        [
+          "N01 Oportunidad",
+          "Registrar y consultar asistencia por aula y fecha; importar registros",
+          "RF06, RF14"
+        ],
+        [
+          "N02 Información conjunta",
+          "Estudiantes, evaluaciones, indicadores y reportes",
+          "RF03, RF04, RF07, RF12"
+        ],
+        [
+          "N03 Comprensión",
+          "Nivel, factores, fecha y estado de atención",
+          "RF08, RF09, RF16, RF20"
+        ],
+        [
+          "N04 Continuidad",
+          "Acciones, responsable, acuerdos e historial",
+          "RF10, RF11"
+        ],
+        [
+          "N05 Ámbito",
+          "Perfiles, institución, aulas y asignaciones",
+          "RF01, RF02, RF13, RF15, RF17–RF19"
+        ],
+        [
+          "N06 Sencillez",
+          "Claridad, consistencia, adaptación e idioma",
+          "RNF01–RNF04, RNF07"
+        ]
+      ]
+    },
+    {
+      "kind": "matrix",
+      "title": "Entradas, tratamiento y salidas",
+      "source": "Informe, Anexo 7, Definir, Arquitectura y Prototipar",
+      "columns": [
+        "Entrada",
+        "Tratamiento propuesto o representado",
+        "Salida"
+      ],
+      "rows": [
+        [
+          "Perfil, institución y aula",
+          "Delimitar lo que corresponde mostrar según el ámbito de operación",
+          "Pantallas docente o directiva con su contexto"
+        ],
+        [
+          "Estudiante, asistencia y evaluaciones",
+          "Consultar conjuntamente sus antecedentes",
+          "Ficha, indicadores o reportes"
+        ],
+        [
+          "Caso de riesgo",
+          "Representar nivel, factores y estado simulados",
+          "Alerta comprensible con contexto"
+        ],
+        [
+          "Acción, responsable y acuerdos",
+          "Registrar y consultar continuidad",
+          "Historial de seguimiento"
+        ]
+      ]
+    },
+    {
+      "kind": "matrix",
+      "title": "Estado de la evidencia por componente",
+      "source": "Informe, Anexo 7, Arquitectura, Prototipar y Evaluar; lámina 4",
+      "columns": [
+        "Estado",
+        "Elemento",
+        "Qué evidencia existe"
+      ],
+      "rows": [
+        [
+          "Propuesto",
+          "Monolito modular, capas, API HTTPS/JSON, persistencia relacional e interoperabilidad",
+          "Escenario futuro y documentación; no operación institucional acreditada"
+        ],
+        [
+          "Diseñado",
+          "Roles, navegación, casos de uso, wireframes y modelo de datos",
+          "Entregables de diseño y diagramas; no prueba por tarea"
+        ],
+        [
+          "Implementado para la demostración",
+          "Interfaz interactiva HTML, CSS y JavaScript",
+          "Recorridos académicos y preventivos disponibles para interactuar"
+        ],
+        [
+          "Simulado",
+          "Señales de riesgo",
+          "Resultados representados sin modelo entrenado"
+        ],
+        [
+          "Evaluado",
+          "Usabilidad percibida",
+          "60 cuestionarios SUS, sin métricas de desempeño"
+        ],
+        [
+          "Validación pendiente",
+          "Predicción, desempeño, integración oficial y uso institucional",
+          "Requerirían pruebas específicas y evidencia adicional"
+        ]
+      ]
+    }
+  ],
+  "topics": {
+    "D01": {
+      "lesson": {
+        "heading": "Por qué se separan las etapas",
+        "body": "Design Thinking organiza el paso desde las necesidades hasta un prototipo que puede evaluarse. Las seis entrevistas informaron el diseño. La medición cuantitativa se realizó con 60 cuestionarios, y no se sabe si hubo personas en común.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-D01",
+        "question": "¿Evaluar con SUS valida todo Design Thinking?",
+        "answer": "El SUS describe cómo fue percibido el prototipo. La coherencia del diseño se apoya en la trazabilidad de necesidades y requisitos; la validación por tarea requiere observación adicional.",
+        "followup": "¿La priorización se hizo por votación de usuarios?",
+        "reply": "El informe la presenta como una valoración documental del equipo basada en tres criterios.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "M02",
+        "D02",
+        "D03"
+      ]
+    },
+    "D02": {
+      "lesson": {
+        "heading": "Flujo funcional y reglas planteadas",
+        "body": "Acceso y ámbito por perfil, registro de asistencia y notas, consulta de alertas, acciones de seguimiento y reportes. El diseño distingue institución, aulas y asignaciones, y vincula una alerta con factores y un historial. Esas reglas orientan permisos y continuidad; en la evaluación no se comprobó su funcionamiento institucional.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-D02",
+        "question": "¿Cómo pasaste del problema al requisito?",
+        "answer": "Por ejemplo, N04 documenta la necesidad de continuidad. De ahí se vincularon RF10 y RF11 con registrar acciones, responsables y el historial. La matriz conserva esa relación.",
+        "followup": "¿Se midió si completaron todo el recorrido?",
+        "reply": "No se documentaron tiempos, errores, incidencias ni registros de éxito individual por tarea.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "F01",
+        "D03",
+        "Q02"
+      ]
+    },
+    "D03": {
+      "lesson": {
+        "heading": "Por qué se propone un monolito modular",
+        "body": "El anexo plantea una unidad de despliegue con módulos y capas para simplificar la operación inicial, sin acoplar las reglas al almacenamiento o a la presentación. La API HTTP segura y JSON, el control de contexto y la persistencia son parte del diseño previsto; los microservicios añadirían un costo que el informe no justifica en esta etapa.",
+        "category": "Interpretación"
+      },
+      "defense": {
+        "id": "P-D03",
+        "question": "¿Ya está integrado con SIAGIE?",
+        "answer": "El prototipo no acredita una conexión oficial operativa. La posible interoperabilidad depende de permisos, especificaciones técnicas, trazabilidad y pruebas.",
+        "followup": "¿Las importaciones acreditan una integración?",
+        "reply": "No. Una carga mediante archivos y un intercambio oficial entre sistemas son capacidades distintas.",
+        "category": "Interpretación",
+        "level": "Avanzada"
+      },
+      "related": [
+        "T02",
+        "J01",
+        "Q02"
+      ]
+    }
+  }
+}
